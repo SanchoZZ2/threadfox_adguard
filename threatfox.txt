@@ -1,4 +1,13 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 guard.maplegrid.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059588/
+127.0.0.1 prod.fitplay.today #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059589/
+127.0.0.1 init.elm-play.today #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059590/
+127.0.0.1 sync9.brew-spot.website #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059591/
+127.0.0.1 registry.grove-canvas.work #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059592/
+127.0.0.1 y0ajd5l1.brawleyfeedtheneed.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059645/
+127.0.0.1 4bp9mi2n.bali-climbing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059644/
+127.0.0.1 bali-climbing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059641/
+127.0.0.1 brawleyfeedtheneed.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059640/
 127.0.0.1 gukgs8gl.aafimabume.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059600/
 127.0.0.1 xwr4ikzv.aafimerangin.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059599/
 127.0.0.1 aafimerangin.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059587/
@@ -31375,4 +31384,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31376
+# Number of entries: 31385
