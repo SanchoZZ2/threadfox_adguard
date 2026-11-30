@@ -1,4 +1,15 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 fearedthegod1.duckdns.org #botnet_cc https://threatfox.abuse.ch/ioc/2062092/
+127.0.0.1 hableenpublicoen123.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2062089/
+127.0.0.1 allunlockexperts.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2062088/
+127.0.0.1 z.bali98.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062086/
+127.0.0.1 n.jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062084/
+127.0.0.1 u2.bahlil.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062085/
+127.0.0.1 acepa.es #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2062081/
+127.0.0.1 attorneyummi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2062080/
+127.0.0.1 www.english-teachers.it #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2062079/
+127.0.0.1 mavexops.net #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2062070/
+127.0.0.1 ilelynxengine.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2062071/
 127.0.0.1 wholsomedirect.com #payload_delivery https://threatfox.abuse.ch/ioc/2061815/
 127.0.0.1 lumeetepack.com #payload_delivery https://threatfox.abuse.ch/ioc/2061816/
 127.0.0.1 metrics.brandiser.net #payload_delivery https://threatfox.abuse.ch/ioc/2061819/
@@ -3977,7 +3988,6 @@
 127.0.0.1 salome.com.ec #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037510/
 127.0.0.1 salvadorefilhos.pt #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037511/
 127.0.0.1 sandrastachura.com #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037512/
-127.0.0.1 schipflinger.at #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037513/
 127.0.0.1 scrd.fr #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037514/
 127.0.0.1 selk.es #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037515/
 127.0.0.1 series-dev.ovh #cc_skimming, win.skimer, Skimer https://threatfox.abuse.ch/ioc/2037516/
@@ -9075,6 +9085,7 @@
 127.0.0.1 zn.8-hhh.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1971071/
 127.0.0.1 8-hhh.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1971072/
 127.0.0.1 istonebath.com.ua #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971242/
+127.0.0.1 blackboxroyalties.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971196/
 127.0.0.1 frame-kite.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/1971176/
 127.0.0.1 fhhiios.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971169/
 127.0.0.1 iae44bmf.cita-top.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971112/
@@ -31584,4 +31595,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31585
+# Number of entries: 31596
