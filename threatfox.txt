@@ -1,4 +1,10 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 z.jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061047/
+127.0.0.1 new.ooospv.com.ua #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2061044/
+127.0.0.1 m7.badar99.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061041/
+127.0.0.1 honleychemicals.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061033/
+127.0.0.1 bluerace.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061032/
+127.0.0.1 fatalpoint.didns.ru #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2061028/
 127.0.0.1 printfly.go.ro #botnet_cc https://threatfox.abuse.ch/ioc/2060647/
 127.0.0.1 c0.onlymodels.cc #botnet_cc https://threatfox.abuse.ch/ioc/2060694/
 127.0.0.1 chijandel.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2060727/
@@ -31205,4 +31211,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31206
+# Number of entries: 31212
