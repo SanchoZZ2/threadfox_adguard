@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 ei5p3d2s.ask-the-rehabber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060866/
+127.0.0.1 ask-the-rehabber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060865/
+127.0.0.1 lihrmp9g.awpwildlife.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060864/
+127.0.0.1 c324nar5.bizzielizzie.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060863/
+127.0.0.1 grewnlora.cloud #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2060862/
+127.0.0.1 bizzielizzie.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060860/
+127.0.0.1 awpwildlife.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060859/
 127.0.0.1 impala2-city.club #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2060842/
 127.0.0.1 22coccolith.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2060841/
 127.0.0.1 l.jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060837/
@@ -31173,4 +31180,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31174
+# Number of entries: 31181
