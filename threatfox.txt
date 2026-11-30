@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 0ixgjnou.bulanaman.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061510/
+127.0.0.1 bulanaman.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061508/
+127.0.0.1 8kodrekr.bulandigital-com.ink #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061506/
+127.0.0.1 bulandigital-com.ink #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061505/
+127.0.0.1 441z8qyy.aafimabume.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061503/
+127.0.0.1 a10.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061502/
+127.0.0.1 chloe-illustree.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061491/
 127.0.0.1 bulanfull.space #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061488/
 127.0.0.1 ctrl.cffcad8e6e.org #botnet_cc, apk.tgtoxic, TgToxic https://threatfox.abuse.ch/ioc/2061335/
 127.0.0.1 ctrl.cffcad8e6e.com #botnet_cc, apk.tgtoxic, TgToxic https://threatfox.abuse.ch/ioc/2061336/
@@ -6041,8 +6048,8 @@
 127.0.0.1 smashroomcity.com.au #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2023010/
 127.0.0.1 tj.akuntoti.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2023007/
 127.0.0.1 rq.anakraja87.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2023006/
-127.0.0.1 h.dewa2.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2022994/
 127.0.0.1 nl.anakraja87.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2022995/
+127.0.0.1 h.dewa2.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2022994/
 127.0.0.1 j.dog69.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2022992/
 127.0.0.1 xc.amav5d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2022993/
 127.0.0.1 9qniujf7.conflict-uk.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2022982/
@@ -7384,6 +7391,7 @@
 127.0.0.1 ec2-aws.ddns.net #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2004060/
 127.0.0.1 zg3rq5s4.antava.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2004051/
 127.0.0.1 namibiagov.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2004022/
+127.0.0.1 domesecurity.com.au #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2003485/
 127.0.0.1 diygardenideas.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2002786/
 127.0.0.1 branthtech.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2002493/
 127.0.0.1 davinci-cc.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2002488/
@@ -31310,4 +31318,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31311
+# Number of entries: 31319
