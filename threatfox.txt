@@ -1,4 +1,15 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 blackshawd.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061317/
+127.0.0.1 edrazzzm-30939.portmap.host #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/2061316/
+127.0.0.1 dwafawaiowdjnww-60446.portmap.host #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2061315/
+127.0.0.1 order.cozykoala.st #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2061195/
+127.0.0.1 street.cozykoala.st #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2061196/
+127.0.0.1 g.jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061260/
+127.0.0.1 k0k.bahlil.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061257/
+127.0.0.1 bahlil.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061258/
+127.0.0.1 lc.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061259/
+127.0.0.1 magmabloodsd.com #payload_delivery https://threatfox.abuse.ch/ioc/2061254/
+127.0.0.1 bulanimlek.monster #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061198/
 127.0.0.1 bulanimlek.it.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061197/
 127.0.0.1 bulanimlek.cyou #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2061194/
 127.0.0.1 vl.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2061193/
@@ -31263,4 +31274,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31264
+# Number of entries: 31275
