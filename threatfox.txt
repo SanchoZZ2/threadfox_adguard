@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 noduki.com #botnet_cc https://threatfox.abuse.ch/ioc/2063171/
+127.0.0.1 voxuv.com #payload_delivery https://threatfox.abuse.ch/ioc/2063166/
+127.0.0.1 trastilo.com #payload_delivery https://threatfox.abuse.ch/ioc/2063167/
+127.0.0.1 uaqhydoo.arthousepenistone.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2063161/
+127.0.0.1 tm.bandar35.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2063160/
+127.0.0.1 kaemper.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2063131/
+127.0.0.1 fit-4u.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2063130/
 127.0.0.1 selomommo.ddns.net #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2063124/
 127.0.0.1 api.tech-site70.today #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2063082/
 127.0.0.1 archive.smart-launch.work #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2063083/
@@ -31424,4 +31431,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31425
+# Number of entries: 31432
