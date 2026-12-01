@@ -1,4 +1,5 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 l2.bandar1.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062658/
 127.0.0.1 turritopsislabs.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2062644/
 127.0.0.1 k.bandar1.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062643/
 127.0.0.1 un.jp69.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2062641/
@@ -6110,6 +6111,9 @@
 127.0.0.1 bs063rhe.didor.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2024565/
 127.0.0.1 didor.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2024564/
 127.0.0.1 qw.anek4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2024563/
+127.0.0.1 magic-gsm.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024537/
+127.0.0.1 on-the-rooftop.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024538/
+127.0.0.1 osarsolutions.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024539/
 127.0.0.1 saacha.co.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024540/
 127.0.0.1 tbull.no #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024541/
 127.0.0.1 thinkautomotriz.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024542/
@@ -6120,9 +6124,6 @@
 127.0.0.1 klaroengenharia.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024534/
 127.0.0.1 lamichoacanapremier2x1longbeach.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024535/
 127.0.0.1 leozalkidigital.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024536/
-127.0.0.1 magic-gsm.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024537/
-127.0.0.1 on-the-rooftop.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024538/
-127.0.0.1 osarsolutions.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024539/
 127.0.0.1 caybrid.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024496/
 127.0.0.1 chapterlead.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024497/
 127.0.0.1 chatturbo.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024498/
@@ -7277,6 +7278,7 @@
 127.0.0.1 fox.chloemullaney.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2011459/
 127.0.0.1 milk.chloemullaney.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2011458/
 127.0.0.1 roiroger.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011448/
+127.0.0.1 rogersroaddental.ca #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011431/
 127.0.0.1 yaebalciganovvjopu.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2011406/
 127.0.0.1 raquellecorazza.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011358/
 127.0.0.1 raquelasensi.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011348/
@@ -7553,6 +7555,7 @@
 127.0.0.1 fastcrimescenecleanupchicago.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005250/
 127.0.0.1 5obvjtqm.bossbey20.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2005231/
 127.0.0.1 abmarketingstudio.co.uk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005227/
+127.0.0.1 roselandhotel.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005224/
 127.0.0.1 9bumokde.yellohotelsharmoni.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2005201/
 127.0.0.1 repositorio.ksdesktop.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005180/
 127.0.0.1 relief.sherinsha.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005171/
@@ -31363,4 +31366,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31364
+# Number of entries: 31367
