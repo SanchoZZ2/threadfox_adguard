@@ -1,4 +1,13 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 classify-c.lodimax.com #botnet_cc, js.fakeupdates, FakeUpdate, GhoLoader https://threatfox.abuse.ch/ioc/2063909/
+127.0.0.1 slexr.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2063918/
+127.0.0.1 slexr800034dl2.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2063931/
+127.0.0.1 g9.bandar699.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2063827/
+127.0.0.1 contact.fnileylaw.com #botnet_cc https://threatfox.abuse.ch/ioc/2063557/
+127.0.0.1 cart.zeeker9.com #botnet_cc https://threatfox.abuse.ch/ioc/2063558/
+127.0.0.1 status.hci-marketingchain.net #botnet_cc https://threatfox.abuse.ch/ioc/2063559/
+127.0.0.1 status.ossoltd.site #botnet_cc https://threatfox.abuse.ch/ioc/2063561/
+127.0.0.1 v1.quikrq.com #botnet_cc https://threatfox.abuse.ch/ioc/2063560/
 127.0.0.1 www.kathleensinclair.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2063582/
 127.0.0.1 x.bakso018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2063555/
 127.0.0.1 cg.bandar699.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2063556/
@@ -6219,6 +6228,7 @@
 127.0.0.1 saacha.co.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024540/
 127.0.0.1 tbull.no #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024541/
 127.0.0.1 thinkautomotriz.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024542/
+127.0.0.1 hanaphaco.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024521/
 127.0.0.1 higheasterraces.co.uk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024522/
 127.0.0.1 hrndecor.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024523/
 127.0.0.1 ibagpremium.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024524/
@@ -6252,7 +6262,6 @@
 127.0.0.1 getec.site #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024518/
 127.0.0.1 giadinhyeuthuong.vn #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024519/
 127.0.0.1 gktour.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024520/
-127.0.0.1 hanaphaco.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024521/
 127.0.0.1 agaemr.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024470/
 127.0.0.1 ahmadimd.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024471/
 127.0.0.1 aileenhawkins.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2024472/
@@ -31476,4 +31485,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31477
+# Number of entries: 31486
