@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 t.jekpot.cc #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064517/
+127.0.0.1 jekpot.cc #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064518/
+127.0.0.1 pn.bandarbo2.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064516/
+127.0.0.1 techtreats.unaux.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064513/
 127.0.0.1 o4.bandarbo2.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064393/
 127.0.0.1 bandarbo2.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064394/
 127.0.0.1 secure-index-api.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064317/
@@ -31780,4 +31784,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31781
+# Number of entries: 31785
