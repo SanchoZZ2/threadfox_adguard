@@ -1,4 +1,21 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 p6s9gowm.cesarvallejocollege.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066299/
+127.0.0.1 ttccssl20co.cc #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066252/
+127.0.0.1 ttctsslre20.cc #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2065856/
+127.0.0.1 q8nhafkq.fayetteinchamber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065849/
+127.0.0.1 s2j5xviv.littlepeoplepreschoolsf.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065848/
+127.0.0.1 fayetteinchamber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065847/
+127.0.0.1 littlepeoplepreschoolsf.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065846/
+127.0.0.1 y.bandi4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065844/
+127.0.0.1 y.jsv88.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065842/
+127.0.0.1 gb.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065843/
+127.0.0.1 mail.mortgubinmd.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065840/
+127.0.0.1 sear-stahl.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2065829/
+127.0.0.1 sear-recycling.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2065830/
+127.0.0.1 vergabe-zentral.de #payload_delivery https://threatfox.abuse.ch/ioc/2065831/
+127.0.0.1 kommunal-vergabe.de #payload_delivery https://threatfox.abuse.ch/ioc/2065832/
+127.0.0.1 lvz-system.de #payload_delivery https://threatfox.abuse.ch/ioc/2065834/
+127.0.0.1 lvr-system.de #payload_delivery https://threatfox.abuse.ch/ioc/2065833/
 127.0.0.1 g.jot4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065795/
 127.0.0.1 pd.bandi4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065796/
 127.0.0.1 legamaster.wpenginepowered.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065792/
@@ -6477,8 +6494,8 @@
 127.0.0.1 kingremcos2026duckdns.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2025699/
 127.0.0.1 ewatoonz404.ddns.net #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2025698/
 127.0.0.1 fi1.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2025697/
-127.0.0.1 hollowick.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025694/
 127.0.0.1 mainenteew.top #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025695/
+127.0.0.1 hollowick.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025694/
 127.0.0.1 rushmereham.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025690/
 127.0.0.1 sagevaleber.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025691/
 127.0.0.1 tansybrookway.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2025692/
@@ -9534,6 +9551,7 @@
 127.0.0.1 clpusserver.xyz #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1972007/
 127.0.0.1 dev.clpcentr.world #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1972008/
 127.0.0.1 aryl.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971997/
+127.0.0.1 wetzelmassage.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971991/
 127.0.0.1 cristaldata.info #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971914/
 127.0.0.1 ukq8hm2z.socop.space #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971859/
 127.0.0.1 arylhive.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971791/
@@ -31711,4 +31729,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31712
+# Number of entries: 31730
