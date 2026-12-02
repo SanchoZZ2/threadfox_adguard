@@ -1,4 +1,14 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 o8vltqdk.gennaraeswings.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066764/
+127.0.0.1 gennaraeswings.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066744/
+127.0.0.1 metbelize.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066743/
+127.0.0.1 trail-99.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/2066741/
+127.0.0.1 node-28.com #botnet_cc, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/2066742/
+127.0.0.1 y1.banditlink.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2066736/
+127.0.0.1 z.jsv88.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2066734/
+127.0.0.1 d.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2066735/
+127.0.0.1 ideapod.it.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066725/
+127.0.0.1 www.munen.epizy.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066726/
 127.0.0.1 gvsfoundation.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2066723/
 127.0.0.1 n.jot4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2066700/
 127.0.0.1 ub.banditlink.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2066698/
@@ -30249,6 +30259,7 @@
 127.0.0.1 fucismarjiaff.com #botnet_cc, win.netsupportmanager_rat, NetSupport, NetSupportManager RAT https://threatfox.abuse.ch/ioc/1783061/
 127.0.0.1 logicvault.icu #payload_delivery https://threatfox.abuse.ch/ioc/1783096/
 127.0.0.1 conseilsst.com #payload_delivery https://threatfox.abuse.ch/ioc/1783077/
+127.0.0.1 cegmester.hellodevs.dev #payload_delivery https://threatfox.abuse.ch/ioc/1783075/
 127.0.0.1 project-ms50192kd15.pages.dev #payload_delivery https://threatfox.abuse.ch/ioc/1783034/
 127.0.0.1 shroom010.duckdns.org #botnet_cc, win.quasar_rat, CinaRAT, QuasarRAT https://threatfox.abuse.ch/ioc/1782986/
 127.0.0.1 bestwebchlen.cyou #payload_delivery https://threatfox.abuse.ch/ioc/1782918/
@@ -31744,4 +31755,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31745
+# Number of entries: 31756
