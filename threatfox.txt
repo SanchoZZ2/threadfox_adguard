@@ -1,4 +1,12 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 777.kim #botnet_cc https://threatfox.abuse.ch/ioc/2065762/
+127.0.0.1 fasttechnical.space #botnet_cc https://threatfox.abuse.ch/ioc/2065763/
+127.0.0.1 r-apireq.vercel.app #payload_delivery, js.contagious_drop, ContagiousDrop https://threatfox.abuse.ch/ioc/2065780/
+127.0.0.1 m8.bandi4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065772/
+127.0.0.1 bandi4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065773/
+127.0.0.1 www.pzu.lic.mybluehost.me #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2065744/
+127.0.0.1 ch-go.kelkoogroup.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2065745/
+127.0.0.1 karaoke.subaupgrade.info #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2065746/
 127.0.0.1 kurru99g.riaputrajayabali.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065690/
 127.0.0.1 oku.bandargocek.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065689/
 127.0.0.1 lijih1qt.greeleygamenight.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065686/
@@ -31700,4 +31708,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31701
+# Number of entries: 31709
