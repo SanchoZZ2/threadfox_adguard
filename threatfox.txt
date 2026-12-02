@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 g.jot4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065795/
+127.0.0.1 pd.bandi4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065796/
+127.0.0.1 legamaster.wpenginepowered.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065792/
 127.0.0.1 777.kim #botnet_cc https://threatfox.abuse.ch/ioc/2065762/
 127.0.0.1 fasttechnical.space #botnet_cc https://threatfox.abuse.ch/ioc/2065763/
 127.0.0.1 r-apireq.vercel.app #payload_delivery, js.contagious_drop, ContagiousDrop https://threatfox.abuse.ch/ioc/2065780/
@@ -31708,4 +31711,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31709
+# Number of entries: 31712
