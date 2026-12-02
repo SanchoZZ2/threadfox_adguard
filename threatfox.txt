@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 s7.bandarbos.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064794/
+127.0.0.1 tulips.bg #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064787/
+127.0.0.1 yim0nly1.berzob.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064786/
 127.0.0.1 x.bandarbos.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064766/
 127.0.0.1 bandarbos.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064767/
 127.0.0.1 csr.browse-gh-codes.beer #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2064745/
@@ -6305,6 +6308,7 @@
 127.0.0.1 softwaresetupelements.com #botnet_cc https://threatfox.abuse.ch/ioc/2025848/
 127.0.0.1 euappshopservices.com #botnet_cc https://threatfox.abuse.ch/ioc/2025849/
 127.0.0.1 getapprecipe.com #botnet_cc https://threatfox.abuse.ch/ioc/2025850/
+127.0.0.1 innodocumentsetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025832/
 127.0.0.1 erverunhubzonece.org #payload_delivery https://threatfox.abuse.ch/ioc/2025833/
 127.0.0.1 docseedocsforma.org #payload_delivery https://threatfox.abuse.ch/ioc/2025834/
 127.0.0.1 appinstallercomponent.com #botnet_cc https://threatfox.abuse.ch/ioc/2025835/
@@ -6320,7 +6324,6 @@
 127.0.0.1 browsercdn.com #botnet_cc https://threatfox.abuse.ch/ioc/2025829/
 127.0.0.1 applicensingstudio.com #botnet_cc https://threatfox.abuse.ch/ioc/2025830/
 127.0.0.1 installerpdf.com #botnet_cc https://threatfox.abuse.ch/ioc/2025831/
-127.0.0.1 innodocumentsetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025832/
 127.0.0.1 thepdfsoftsetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025826/
 127.0.0.1 versioncrccheck.com #botnet_cc https://threatfox.abuse.ch/ioc/2025827/
 127.0.0.1 glkk0b2o.gagu.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2025825/
@@ -7797,6 +7800,7 @@
 127.0.0.1 bbdrou.cc #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2006855/
 127.0.0.1 azcosteel.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2006854/
 127.0.0.1 atlancoproducts.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2006853/
+127.0.0.1 www.jenniferaron.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2006810/
 127.0.0.1 walshtimberflooring.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2006575/
 127.0.0.1 d2jlyc6m.bossbeyhouse.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2006567/
 127.0.0.1 www.tawdeatithibhavan.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2006560/
@@ -31550,4 +31554,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31551
+# Number of entries: 31555
