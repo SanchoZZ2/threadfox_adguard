@@ -1,4 +1,10 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 atolg4hvoi.localto.net #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2065052/
+127.0.0.1 2ybpn0zaxg.localto.net #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2065051/
+127.0.0.1 ta05eec2.goreecuisinechicago.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065033/
+127.0.0.1 p.jne6d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065032/
+127.0.0.1 goreecuisinechicago.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2065031/
+127.0.0.1 fq.bandarbos.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2065030/
 127.0.0.1 rt.bandarbos.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2064917/
 127.0.0.1 brusfr.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064905/
 127.0.0.1 7hz2pyqj.bulanasia.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2064884/
@@ -6318,6 +6324,8 @@
 127.0.0.1 softwaresetupelements.com #botnet_cc https://threatfox.abuse.ch/ioc/2025848/
 127.0.0.1 euappshopservices.com #botnet_cc https://threatfox.abuse.ch/ioc/2025849/
 127.0.0.1 getapprecipe.com #botnet_cc https://threatfox.abuse.ch/ioc/2025850/
+127.0.0.1 softwarearmamerica.com #botnet_cc https://threatfox.abuse.ch/ioc/2025828/
+127.0.0.1 browsercdn.com #botnet_cc https://threatfox.abuse.ch/ioc/2025829/
 127.0.0.1 applicensingstudio.com #botnet_cc https://threatfox.abuse.ch/ioc/2025830/
 127.0.0.1 installerpdf.com #botnet_cc https://threatfox.abuse.ch/ioc/2025831/
 127.0.0.1 innodocumentsetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025832/
@@ -6332,8 +6340,6 @@
 127.0.0.1 appsetupelements.com #botnet_cc https://threatfox.abuse.ch/ioc/2025841/
 127.0.0.1 appsetupunits.com #botnet_cc https://threatfox.abuse.ch/ioc/2025842/
 127.0.0.1 licensedsoftwareatelier.com #botnet_cc https://threatfox.abuse.ch/ioc/2025843/
-127.0.0.1 softwarearmamerica.com #botnet_cc https://threatfox.abuse.ch/ioc/2025828/
-127.0.0.1 browsercdn.com #botnet_cc https://threatfox.abuse.ch/ioc/2025829/
 127.0.0.1 thepdfsoftsetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025826/
 127.0.0.1 versioncrccheck.com #botnet_cc https://threatfox.abuse.ch/ioc/2025827/
 127.0.0.1 glkk0b2o.gagu.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2025825/
@@ -8526,6 +8532,7 @@
 127.0.0.1 26v6dh2m.warmwaffles.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1984402/
 127.0.0.1 6qnia8r3.pooker.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1984397/
 127.0.0.1 mahed.co.ir #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1984368/
+127.0.0.1 www.veghelinbeeld.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1984366/
 127.0.0.1 tonicteaching.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1984363/
 127.0.0.1 chicassalondebelleza.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1984342/
 127.0.0.1 fourseasonsgarden.hu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1984340/
@@ -8655,6 +8662,7 @@
 127.0.0.1 www.shukong.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982636/
 127.0.0.1 www.sicopatasdevina.cl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982634/
 127.0.0.1 zen-video-arrest-monster.xyz #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1982631/
+127.0.0.1 www.seneca-copharma.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982624/
 127.0.0.1 www.jaipuragratour.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982623/
 127.0.0.1 www.renataprates.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982620/
 127.0.0.1 www.rochaemucholowski.adv.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1982618/
@@ -30740,6 +30748,7 @@
 127.0.0.1 at3.227api.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1384792/
 127.0.0.1 ns3177629.ip-51-195-60.eu #botnet_cc https://threatfox.abuse.ch/ioc/1383739/
 127.0.0.1 drrugs.xyz #botnet_cc https://threatfox.abuse.ch/ioc/1382512/
+127.0.0.1 mrcrubsaf.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1381866/
 127.0.0.1 update.mloadspring.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1380875/
 127.0.0.1 upgrade.mloadspring.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1380878/
 127.0.0.1 ns2.yukklzwo.vip #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1380836/
@@ -30870,6 +30879,7 @@
 127.0.0.1 statehaller.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1188009/
 127.0.0.1 lectricelfuel.com #payload_delivery, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1184607/
 127.0.0.1 www.goocoinorg.com #payload_delivery, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1184615/
+127.0.0.1 portlandcor.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1179596/
 127.0.0.1 timremcos.ddns.net #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1177688/
 127.0.0.1 wcbradley.duckdns.org #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1177540/
 127.0.0.1 warmoni147.duckdns.org #botnet_cc, win.ave_maria, AVE_MARIA, AveMariaRAT https://threatfox.abuse.ch/ioc/1168350/
@@ -31565,4 +31575,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 31566
+# Number of entries: 31576
