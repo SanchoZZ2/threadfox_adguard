@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 hollingsworth-kelley.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2067945/
+127.0.0.1 oc.bantai18.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2067944/
+127.0.0.1 d.jsv88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2067942/
+127.0.0.1 ffz.balangtoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2067943/
 127.0.0.1 www.sakemania.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2067909/
 127.0.0.1 stealthcues.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2067905/
 127.0.0.1 www.igaitconsulting.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2067908/
@@ -30869,4 +30873,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30870
+# Number of entries: 30874
