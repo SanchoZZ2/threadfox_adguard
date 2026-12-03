@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 api-v2.kukrascoltd.com #botnet_cc, js.fakeupdates, FakeUpdate, GhoLoader https://threatfox.abuse.ch/ioc/2068360/
+127.0.0.1 z.jul88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068359/
+127.0.0.1 ij.banteng238.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068358/
+127.0.0.1 sajibahmed.unaux.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068346/
+127.0.0.1 lab-c2.qqyln.cn #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/2068344/
 127.0.0.1 mytek.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068274/
 127.0.0.1 decoce.com.ar #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068275/
 127.0.0.1 www.bagagliculinari.it #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068276/
@@ -8129,6 +8134,7 @@
 127.0.0.1 ecprofessionals.co #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1983102/
 127.0.0.1 kucabi.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983091/
 127.0.0.1 vzilnrw3.sleavepiker.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1983081/
+127.0.0.1 kk.testgeek.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983079/
 127.0.0.1 y3ppxpso.fazbet1.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1983078/
 127.0.0.1 kejda.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983072/
 127.0.0.1 kaylamilleruxdesigner.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983069/
@@ -30859,4 +30865,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30860
+# Number of entries: 30866
