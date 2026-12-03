@@ -1,4 +1,6 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 v.banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069169/
+127.0.0.1 www.apmaintenance.co.za #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2069164/
 127.0.0.1 smb.banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069142/
 127.0.0.1 nomad-streetfood.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068931/
 127.0.0.1 w.kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068866/
@@ -6722,6 +6724,7 @@
 127.0.0.1 revitalis.rsmdigital.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2016643/
 127.0.0.1 redislanddrivingschool.ie #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2016590/
 127.0.0.1 ratze.eu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2016584/
+127.0.0.1 radiosandviken.se #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2016550/
 127.0.0.1 radiopetrecaretzu.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2016549/
 127.0.0.1 k81f5l4o.kunci.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2016509/
 127.0.0.1 uzpzgday.bossbeyprimecenter.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2016508/
@@ -30917,4 +30920,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30918
+# Number of entries: 30921
