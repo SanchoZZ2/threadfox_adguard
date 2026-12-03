@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 h1.bantai18.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068078/
+127.0.0.1 paperharbor.xyz #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068077/
+127.0.0.1 meadowdesk.xyz #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068075/
+127.0.0.1 simpol.info #payload_delivery, win.remus, Remus https://threatfox.abuse.ch/ioc/2068054/
+127.0.0.1 rateclue.com #payload_delivery, win.remus, Remus https://threatfox.abuse.ch/ioc/2068055/
 127.0.0.1 mayo2020.duckdns.org #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/2068053/
 127.0.0.1 v1o12ugx.fayetteinchamber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068015/
 127.0.0.1 w.jul88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068013/
@@ -30827,4 +30832,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30828
+# Number of entries: 30833
