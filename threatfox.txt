@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 nomad-streetfood.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068931/
+127.0.0.1 w.kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068866/
+127.0.0.1 x0.banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068867/
+127.0.0.1 jasminetumulus.net #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2068864/
+127.0.0.1 gardeniatell.net #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2068865/
 127.0.0.1 hz.banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068824/
 127.0.0.1 w.jsv88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068822/
 127.0.0.1 mmt.bangun88.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068823/
@@ -30911,4 +30916,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30912
+# Number of entries: 30917
