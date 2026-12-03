@@ -1,4 +1,13 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 mytek.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068274/
+127.0.0.1 decoce.com.ar #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068275/
+127.0.0.1 www.bagagliculinari.it #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068276/
+127.0.0.1 www.effie-europe.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068310/
+127.0.0.1 rasamasa.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068333/
+127.0.0.1 ak.banteng238.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068332/
+127.0.0.1 www.obitrust.us #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2068307/
+127.0.0.1 www.obitrustbackup.us #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2068308/
+127.0.0.1 www.obitrustbackup1.us #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2068309/
 127.0.0.1 beyondpilot.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2068170/
 127.0.0.1 hck.an7dar.online #botnet_cc https://threatfox.abuse.ch/ioc/2068174/
 127.0.0.1 leadersnetwork.mk #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068273/
@@ -30850,4 +30859,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30851
+# Number of entries: 30860
