@@ -1,4 +1,10 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 riaputrajayabali.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068751/
+127.0.0.1 a.kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068749/
+127.0.0.1 kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068750/
+127.0.0.1 mli5bgym.chesterbulkleyhouse.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068747/
+127.0.0.1 ir.banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068745/
+127.0.0.1 banteng79.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068746/
 127.0.0.1 glonas.am #payload_delivery https://threatfox.abuse.ch/ioc/2068734/
 127.0.0.1 none.tail74cf4.ts.net #botnet_cc https://threatfox.abuse.ch/ioc/2068573/
 127.0.0.1 tox.abilinski.com #botnet_cc https://threatfox.abuse.ch/ioc/2068574/
@@ -8612,6 +8618,7 @@
 127.0.0.1 azflexfit.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978861/
 127.0.0.1 autopartesdonjulian.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978801/
 127.0.0.1 ktoktotam.cc #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1978788/
+127.0.0.1 aterra.co.il #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978771/
 127.0.0.1 artnsalvage.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978753/
 127.0.0.1 araestudio.es #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978686/
 127.0.0.1 app.outilisation.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978683/
@@ -17478,6 +17485,7 @@
 127.0.0.1 setup.waveboard.one #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/1865973/
 127.0.0.1 lucienbordes.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865958/
 127.0.0.1 perennial.lifestyle #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865879/
+127.0.0.1 miwukvillageinn.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865801/
 127.0.0.1 sandra.eichner.eu #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865605/
 127.0.0.1 riverdogsblues.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865585/
 127.0.0.1 reformasycubiertas.es #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865566/
@@ -30894,4 +30902,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30895
+# Number of entries: 30903
