@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 beyondpilot.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2068170/
+127.0.0.1 hck.an7dar.online #botnet_cc https://threatfox.abuse.ch/ioc/2068174/
+127.0.0.1 leadersnetwork.mk #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068273/
+127.0.0.1 mbbauditing.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2068272/
+127.0.0.1 mmj.banteng238.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068204/
 127.0.0.1 ezpsimu6.artiglobe.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2068171/
 127.0.0.1 bangun88.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068166/
 127.0.0.1 f.jul88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068167/
@@ -12848,6 +12853,7 @@
 127.0.0.1 flint-32.com #botnet_cc, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/1906299/
 127.0.0.1 abode-veify20auth.es #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1906292/
 127.0.0.1 zlf33nhy.ingoaccountabilitycharter.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1906274/
+127.0.0.1 intuitiveuae.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1906267/
 127.0.0.1 740h2wzc.birthdaygenerator.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1906241/
 127.0.0.1 q4matles.us-theeloncode.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1906231/
 127.0.0.1 yi4ip7ew.everythingisephemere.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1906212/
@@ -30844,4 +30850,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30845
+# Number of entries: 30851
