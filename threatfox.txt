@@ -1,4 +1,22 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 glonas.am #payload_delivery https://threatfox.abuse.ch/ioc/2068734/
+127.0.0.1 none.tail74cf4.ts.net #botnet_cc https://threatfox.abuse.ch/ioc/2068573/
+127.0.0.1 tox.abilinski.com #botnet_cc https://threatfox.abuse.ch/ioc/2068574/
+127.0.0.1 tox.initramfs.io #botnet_cc https://threatfox.abuse.ch/ioc/2068575/
+127.0.0.1 tox1.mf-net.eu #botnet_cc https://threatfox.abuse.ch/ioc/2068576/
+127.0.0.1 tox2.mf-net.eu #botnet_cc https://threatfox.abuse.ch/ioc/2068577/
+127.0.0.1 tox3.mf-net.eu #botnet_cc https://threatfox.abuse.ch/ioc/2068578/
+127.0.0.1 tox4.mf-net.eu #botnet_cc https://threatfox.abuse.ch/ioc/2068579/
+127.0.0.1 lilith-baseofknowledge.com #botnet_cc https://threatfox.abuse.ch/ioc/2068592/
+127.0.0.1 www.vergabe-zentral.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068651/
+127.0.0.1 www.kommunal-vergabe.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068652/
+127.0.0.1 www.lvr-system.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068653/
+127.0.0.1 www.lvz-system.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068654/
+127.0.0.1 www.ern-register.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068655/
+127.0.0.1 www.ern-system.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068656/
+127.0.0.1 unostroagesdeel.cc #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2068657/
+127.0.0.1 mo.banteng238.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2068650/
+127.0.0.1 lousyprint.eu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2068631/
 127.0.0.1 nmdzzsm7qjy7qjq5m3ifuz7wepip2adjlkscve5s3b2ewpi6wvqnq3ad.onion #botnet_cc https://threatfox.abuse.ch/ioc/2068377/
 127.0.0.1 e5rxsuuekmchzcenbmvjgl56on6sif3w6m3uwvtloxtwxkwiix4yerid.onion #botnet_cc https://threatfox.abuse.ch/ioc/2068378/
 127.0.0.1 oqz6e2nnyiq67afecfmk4t62ivbp2eelupfrcvcw4bd72ockryplblqd.onion #botnet_cc https://threatfox.abuse.ch/ioc/2068379/
@@ -7174,6 +7192,7 @@
 127.0.0.1 45b54h98.bossbeyonline.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2011190/
 127.0.0.1 earthelectric.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011188/
 127.0.0.1 tifa984a.antava.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2011184/
+127.0.0.1 djbandcamp.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011182/
 127.0.0.1 freiaag.lol #payload_delivery, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/2011181/
 127.0.0.1 daydu-monheim.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2011179/
 127.0.0.1 abigo54343.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2011172/
@@ -30875,4 +30894,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30876
+# Number of entries: 30895
