@@ -1,4 +1,14 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 performanceadditives.us #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072723/
+127.0.0.1 www.careforcrashvictims.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072724/
+127.0.0.1 tickettossersclub.ca #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072725/
+127.0.0.1 orbis783.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072726/
+127.0.0.1 gskill.cfd #payload_delivery, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2072739/
+127.0.0.1 xsza.net #botnet_cc, js.spypress, SpyPress https://threatfox.abuse.ch/ioc/2072744/
+127.0.0.1 www.sear-recycling.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2072812/
+127.0.0.1 www.sear-stahl.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2072813/
+127.0.0.1 a.kda77.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072808/
+127.0.0.1 p.banteng32.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072809/
 127.0.0.1 dp.bapaspin.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072711/
 127.0.0.1 thekittenpalace.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2072614/
 127.0.0.1 d.kb20.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072603/
@@ -30479,4 +30489,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30480
+# Number of entries: 30490
