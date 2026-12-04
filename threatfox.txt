@@ -1,4 +1,5 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 dp.bapaspin.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072711/
 127.0.0.1 thekittenpalace.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2072614/
 127.0.0.1 d.kb20.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2072603/
 127.0.0.1 sprightlynotes.com #botnet_cc, win.satacom, CurlyGate, LegionLoader https://threatfox.abuse.ch/ioc/2072602/
@@ -5256,6 +5257,7 @@
 127.0.0.1 alert.bakerypark51.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2029853/
 127.0.0.1 hz0pdzsw.zayce.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029852/
 127.0.0.1 tasma.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029851/
+127.0.0.1 yalla-shoof.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029829/
 127.0.0.1 youmobile.com.pk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029830/
 127.0.0.1 z-taraz.kz #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029831/
 127.0.0.1 zalonku.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029832/
@@ -5289,7 +5291,6 @@
 127.0.0.1 whitelotusdigital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029826/
 127.0.0.1 worldsmostexpensivedoctor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029827/
 127.0.0.1 wtdc.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029828/
-127.0.0.1 yalla-shoof.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029829/
 127.0.0.1 manzeal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029761/
 127.0.0.1 masfiresafetyesg.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029762/
 127.0.0.1 maxximusservicos.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029763/
@@ -11157,6 +11158,7 @@
 127.0.0.1 vrdx99th.bet313.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1934167/
 127.0.0.1 orlandofilmspecialists.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1934099/
 127.0.0.1 bet303iran.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1933940/
+127.0.0.1 registrabrasilreurb.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1933686/
 127.0.0.1 sifacare.co.uk #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1933232/
 127.0.0.1 rc-hall.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1933147/
 127.0.0.1 stanrdardreserve.xyz #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1932851/
@@ -30477,4 +30479,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30478
+# Number of entries: 30480
