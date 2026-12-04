@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 y.kl018.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2073231/
+127.0.0.1 kl018.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2073232/
+127.0.0.1 i01.banteng32.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2073230/
+127.0.0.1 api.officeworks.ph #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073197/
+127.0.0.1 adeizacarefoundation.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073198/
 127.0.0.1 theleisurelifeofjo.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073113/
 127.0.0.1 humaitaturismo.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073075/
 127.0.0.1 atomicai.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073042/
@@ -5272,6 +5277,8 @@
 127.0.0.1 alert.bakerypark51.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2029853/
 127.0.0.1 hz0pdzsw.zayce.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029852/
 127.0.0.1 tasma.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029851/
+127.0.0.1 visitakagera.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029824/
+127.0.0.1 voltizopk.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029825/
 127.0.0.1 whitelotusdigital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029826/
 127.0.0.1 worldsmostexpensivedoctor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029827/
 127.0.0.1 wtdc.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029828/
@@ -5304,8 +5311,6 @@
 127.0.0.1 ttweakmaps.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029821/
 127.0.0.1 uk88eu.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029822/
 127.0.0.1 vic88.vc #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029823/
-127.0.0.1 visitakagera.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029824/
-127.0.0.1 voltizopk.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029825/
 127.0.0.1 manzeal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029761/
 127.0.0.1 masfiresafetyesg.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029762/
 127.0.0.1 maxximusservicos.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029763/
@@ -7478,6 +7483,7 @@
 127.0.0.1 sail91.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/1999465/
 127.0.0.1 lift50.com #botnet_cc, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/1999466/
 127.0.0.1 www.backup.masjidulemaan.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999454/
+127.0.0.1 www.spanishtutorfortmyers.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999452/
 127.0.0.1 www.karagkiozis-chatzianagnostou.gr #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999389/
 127.0.0.1 www.k-diaspora.biz #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999380/
 127.0.0.1 ubbrobccheck20.cc #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1999278/
@@ -30496,4 +30502,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30497
+# Number of entries: 30503
