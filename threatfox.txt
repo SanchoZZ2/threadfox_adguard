@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 bruzanelmori.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2069459/
+127.0.0.1 h.banteng879.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069369/
+127.0.0.1 k.kda77.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069367/
+127.0.0.1 wz.bangun88.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069368/
 127.0.0.1 c.kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069319/
 127.0.0.1 g2.banteng879.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069320/
 127.0.0.1 patvn.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2069310/
@@ -8092,6 +8096,7 @@
 127.0.0.1 nikogdatakonebilo.cc #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1980851/
 127.0.0.1 4fidcxke.alldez.nl #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1980848/
 127.0.0.1 alldez.nl #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1980813/
+127.0.0.1 international.xpand.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1980812/
 127.0.0.1 institutoandura.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1980810/
 127.0.0.1 innersightcoach.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1980806/
 127.0.0.1 inggeobur.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1980803/
@@ -30316,4 +30321,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30317
+# Number of entries: 30322
