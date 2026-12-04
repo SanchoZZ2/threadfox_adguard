@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 m.bapakjp.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2071889/
+127.0.0.1 iu.banteng32.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2071886/
+127.0.0.1 banteng32.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2071887/
+127.0.0.1 gg.kb20.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2071888/
 127.0.0.1 yahubox.sawit.cc.cd #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2071809/
 127.0.0.1 payload.sawit.cc.cd #payload_delivery, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2071810/
 127.0.0.1 btb.bapakjp.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2071806/
@@ -7518,6 +7522,7 @@
 127.0.0.1 arvion.network #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/1997804/
 127.0.0.1 apache-update.ddns.net #botnet_cc, elf.tsunami, Muhstik, Radiation https://threatfox.abuse.ch/ioc/1997796/
 127.0.0.1 apache-update.csproject.org #botnet_cc, elf.tsunami, Muhstik, Radiation https://threatfox.abuse.ch/ioc/1997797/
+127.0.0.1 staging.lisadegen.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997778/
 127.0.0.1 qsfk19eq.verticalrewards.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1997750/
 127.0.0.1 sskkonjuh.ba #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997748/
 127.0.0.1 pumicebarrow.info #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/1997671/
@@ -8023,6 +8028,7 @@
 127.0.0.1 aw52ywxpzf9kyxrhxzawoa.is #botnet_cc https://threatfox.abuse.ch/ioc/1981883/
 127.0.0.1 loposoniois.com #payload_delivery https://threatfox.abuse.ch/ioc/1981887/
 127.0.0.1 remc.standsbup.com #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/1981858/
+127.0.0.1 training.lyceumsecurity.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1981853/
 127.0.0.1 transportesandrio.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1981849/
 127.0.0.1 setup.vibe-store.live #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/1981846/
 127.0.0.1 tr.capital-experts.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1981839/
@@ -30425,4 +30431,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30426
+# Number of entries: 30432
