@@ -1,4 +1,10 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 9cmij7w6.free.tryportwarp.cc #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2070084/
+127.0.0.1 vdffie5w.free.tryportwarp.cc #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/2070082/
+127.0.0.1 yuluablu.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/2070083/
+127.0.0.1 i.kb200.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069949/
+127.0.0.1 cu.bapak178.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069717/
+127.0.0.1 rh8dtw2t.fayetteinchamber.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2069684/
 127.0.0.1 a9.banteng879.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2069465/
 127.0.0.1 www.dreamlover.com.au #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2069462/
 127.0.0.1 bruzanelmori.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2069459/
@@ -5114,8 +5120,8 @@
 127.0.0.1 starelementrestoration.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029871/
 127.0.0.1 pgknieruchomosci.pl #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029872/
 127.0.0.1 leadingagency.co #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029877/
-127.0.0.1 onmservices.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029873/
 127.0.0.1 myslotgame.top #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029874/
+127.0.0.1 onmservices.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029873/
 127.0.0.1 mastermindescapekc.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029875/
 127.0.0.1 ww25.trybuilder.website #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029876/
 127.0.0.1 insurmedia.co.uk #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029879/
@@ -7416,6 +7422,7 @@
 127.0.0.1 swgnj9q0.mon-iam-espace-esa-lia.online #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1997902/
 127.0.0.1 test.fbmeliquidation.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997888/
 127.0.0.1 tailorexecutive.kastner.com.au #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997867/
+127.0.0.1 synchro-vasq.unidermaperu.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997855/
 127.0.0.1 svpmag.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997851/
 127.0.0.1 tamarackhenge.org #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/1997845/
 127.0.0.1 strangemeteor.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1997836/
@@ -29628,6 +29635,7 @@
 127.0.0.1 statehaller.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1188009/
 127.0.0.1 lectricelfuel.com #payload_delivery, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1184607/
 127.0.0.1 www.goocoinorg.com #payload_delivery, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1184615/
+127.0.0.1 peersneaps.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1183593/
 127.0.0.1 portlandcor.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1179596/
 127.0.0.1 timremcos.ddns.net #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1177688/
 127.0.0.1 wcbradley.duckdns.org #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1177540/
@@ -30323,4 +30331,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30324
+# Number of entries: 30332
