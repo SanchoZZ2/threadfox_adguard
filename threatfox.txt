@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 theleisurelifeofjo.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073113/
+127.0.0.1 humaitaturismo.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073075/
+127.0.0.1 atomicai.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2073042/
 127.0.0.1 performanceadditives.us #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072723/
 127.0.0.1 www.careforcrashvictims.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072724/
 127.0.0.1 tickettossersclub.ca #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2072725/
@@ -5267,6 +5270,9 @@
 127.0.0.1 alert.bakerypark51.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2029853/
 127.0.0.1 hz0pdzsw.zayce.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029852/
 127.0.0.1 tasma.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029851/
+127.0.0.1 whitelotusdigital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029826/
+127.0.0.1 worldsmostexpensivedoctor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029827/
+127.0.0.1 wtdc.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029828/
 127.0.0.1 yalla-shoof.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029829/
 127.0.0.1 youmobile.com.pk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029830/
 127.0.0.1 z-taraz.kz #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029831/
@@ -5298,9 +5304,6 @@
 127.0.0.1 vic88.vc #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029823/
 127.0.0.1 visitakagera.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029824/
 127.0.0.1 voltizopk.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029825/
-127.0.0.1 whitelotusdigital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029826/
-127.0.0.1 worldsmostexpensivedoctor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029827/
-127.0.0.1 wtdc.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029828/
 127.0.0.1 manzeal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029761/
 127.0.0.1 masfiresafetyesg.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029762/
 127.0.0.1 maxximusservicos.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029763/
@@ -30309,6 +30312,7 @@
 127.0.0.1 360safeupdate.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1023821/
 127.0.0.1 aksaholdings.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1021044/
 127.0.0.1 vvft.hu #payload_delivery, win.qakbot, Oakboat, Pinkslipbot https://threatfox.abuse.ch/ioc/1019916/
+127.0.0.1 tierraunder.com.ar #payload_delivery, win.qakbot, Oakboat, Pinkslipbot https://threatfox.abuse.ch/ioc/1019816/
 127.0.0.1 msisfx.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1012628/
 127.0.0.1 paper-tiger.com.au #payload_delivery, win.qakbot, Oakboat, Pinkslipbot https://threatfox.abuse.ch/ioc/1011624/
 127.0.0.1 avavillas.com #payload_delivery, win.qakbot, Oakboat, Pinkslipbot https://threatfox.abuse.ch/ioc/1011266/
@@ -30489,4 +30493,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30490
+# Number of entries: 30494
