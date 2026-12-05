@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 xnhbzf.com #botnet_cc, win.valley_rat, Winos, ValleyRAT https://threatfox.abuse.ch/ioc/2074524/
+127.0.0.1 7bj7bbzh.dralanmacdonald.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074521/
+127.0.0.1 dralanmacdonald.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074520/
+127.0.0.1 jo0nl06v.denholme.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074519/
+127.0.0.1 denholme.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074517/
 127.0.0.1 5vvt3f1m.descubredinamarca.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074470/
 127.0.0.1 descubredinamarca.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074468/
 127.0.0.1 hadescheats.cc #payload_delivery, win.mops_stealer, MopsStealer https://threatfox.abuse.ch/ioc/2074319/
@@ -7900,6 +7905,7 @@
 127.0.0.1 4hqwi3xf.expotour.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1985872/
 127.0.0.1 expotour.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1985628/
 127.0.0.1 or2by62l.urgentblue.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1985233/
+127.0.0.1 seasprayfiley.co.uk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1985120/
 127.0.0.1 lunchlinkwp.csgofinland.fi #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1985069/
 127.0.0.1 6bjuquuj.exploreargentina.tours #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1985065/
 127.0.0.1 exploreargentina.tours #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1985063/
@@ -8012,6 +8018,7 @@
 127.0.0.1 anthonyhamlock.cyber-demo-client-website2.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983248/
 127.0.0.1 9blb0qgz.emanuellejaques.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1983246/
 127.0.0.1 emanuellejaques.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1983242/
+127.0.0.1 lp.wooddesignpe.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983241/
 127.0.0.1 loseweightandlookyounger.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983237/
 127.0.0.1 impaq.us #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983235/
 127.0.0.1 kfzgutachterputzke.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1983228/
@@ -28802,6 +28809,7 @@
 127.0.0.1 de5tre.digital #payload_delivery https://threatfox.abuse.ch/ioc/1796875/
 127.0.0.1 addin-fita.digital #payload_delivery https://threatfox.abuse.ch/ioc/1796872/
 127.0.0.1 prokladka.lol #payload_delivery https://threatfox.abuse.ch/ioc/1796755/
+127.0.0.1 surgigate.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1796665/
 127.0.0.1 api.nailproxy.space #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1796612/
 127.0.0.1 spellmarketplace.club #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1796615/
 127.0.0.1 varmil9.digital #payload_delivery https://threatfox.abuse.ch/ioc/1796485/
@@ -30418,4 +30426,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30419
+# Number of entries: 30427
