@@ -1,4 +1,17 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 benderaudiotech.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075386/
+127.0.0.1 client.moons.lu #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075384/
+127.0.0.1 t9indknd.graceumcabb.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075383/
+127.0.0.1 yandexes.top #botnet_cc https://threatfox.abuse.ch/ioc/2075358/
+127.0.0.1 support.wealthsponsors.online #botnet_cc https://threatfox.abuse.ch/ioc/2075372/
+127.0.0.1 nemo168win.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2075378/
+127.0.0.1 graceumcabb.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075380/
+127.0.0.1 bel-zvezda.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075379/
+127.0.0.1 ayazahra.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075369/
+127.0.0.1 aurisotoplastik.gelo.at #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075364/
+127.0.0.1 1q1e3qmg.higheredibles.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075363/
+127.0.0.1 higheredibles.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075362/
+127.0.0.1 bhawanatulachan.com.np #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075359/
 127.0.0.1 beyondtheglasshockey.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075356/
 127.0.0.1 beta.vitaminatrading.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075348/
 127.0.0.1 beabadoukulele.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075347/
@@ -5446,9 +5459,9 @@
 127.0.0.1 tackalddestinationsX3.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2031648/
 127.0.0.1 ineditas.top #botnet_cc https://threatfox.abuse.ch/ioc/2031379/
 127.0.0.1 mng.digafertiliser.com #botnet_cc, js.fakeupdates, FakeUpdate, GhoLoader https://threatfox.abuse.ch/ioc/2031642/
-127.0.0.1 s7.apigacor77.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031638/
 127.0.0.1 bx.arenapildun.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031639/
 127.0.0.1 arenapildun.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031640/
+127.0.0.1 s7.apigacor77.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031638/
 127.0.0.1 z.gki4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031377/
 127.0.0.1 gki4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2031378/
 127.0.0.1 myjazfov.sishi.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2031376/
@@ -10678,6 +10691,7 @@
 127.0.0.1 tq.sonqhong.com #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1952568/
 127.0.0.1 covrn.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1952565/
 127.0.0.1 b2h67sy5.kaarenorge.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1952564/
+127.0.0.1 www.primoautoparts.com.au #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1952559/
 127.0.0.1 gencaltchacleanchrck.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1952487/
 127.0.0.1 lens80.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1952488/
 127.0.0.1 ilovemonney.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1952494/
@@ -30680,4 +30694,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30681
+# Number of entries: 30695
