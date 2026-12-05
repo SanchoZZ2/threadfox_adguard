@@ -1,4 +1,14 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 ceramibel.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075519/
+127.0.0.1 centrum-efektywnosci.pl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075506/
+127.0.0.1 realsus.net #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2075504/
+127.0.0.1 catalinahillsbcs.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075503/
+127.0.0.1 carlease-miyakonojo.jp #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075502/
+127.0.0.1 zequasa.kozow.com #botnet_cc, win.quasar_rat, CinaRAT, QuasarRAT https://threatfox.abuse.ch/ioc/2075501/
+127.0.0.1 m.kl018.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2075499/
+127.0.0.1 97lfj30a.festifools.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075498/
+127.0.0.1 festifools.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075494/
+127.0.0.1 bumradio018.rs #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075492/
 127.0.0.1 brcaps.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075480/
 127.0.0.1 bprdutaadiarta.co.id #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075479/
 127.0.0.1 botmastermedia.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075466/
@@ -30712,4 +30722,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30713
+# Number of entries: 30723
