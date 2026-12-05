@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 u0.banteng32.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2074268/
+127.0.0.1 t0zviss2.deliziati.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074255/
+127.0.0.1 deliziati.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074254/
 127.0.0.1 uyut54jd.disasterlawafrica.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074253/
 127.0.0.1 novitest.yousite-customers.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074252/
 127.0.0.1 disasterlawafrica.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2074250/
@@ -30337,4 +30340,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30338
+# Number of entries: 30341
