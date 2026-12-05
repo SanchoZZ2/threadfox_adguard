@@ -1,4 +1,17 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 balicyber.id #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075320/
+127.0.0.1 backonys.lt #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075308/
+127.0.0.1 darklinkjk.cyou #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2075106/
+127.0.0.1 onebytewave.site #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2075107/
+127.0.0.1 lightnodezx.cyou #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2075108/
+127.0.0.1 primroutekl.cyou #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2075109/
+127.0.0.1 graciousme.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/2075099/
+127.0.0.1 babulab.org #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075094/
+127.0.0.1 willowframe.xyz #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2075085/
+127.0.0.1 armbarcreative.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075084/
+127.0.0.1 atlasgo.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075042/
+127.0.0.1 brisk-thistle-taerfliae.pro #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2075041/
+127.0.0.1 apriori.world #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075040/
 127.0.0.1 s90tcf82.fdnymuseumshop.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075038/
 127.0.0.1 arshsazann.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075037/
 127.0.0.1 fdnymuseumshop.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2075036/
@@ -30651,4 +30664,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30652
+# Number of entries: 30665
