@@ -7443,6 +7443,7 @@
 127.0.0.1 10buigpz.bossbey19.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1999728/
 127.0.0.1 bossbey19.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1999719/
 127.0.0.1 jxk.imarapi.st #botnet_cc, elf.jackskid, RCtea, Jackskid https://threatfox.abuse.ch/ioc/1999579/
+127.0.0.1 paringenieria.es #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999576/
 127.0.0.1 otlosushi.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1999572/
 127.0.0.1 lb.heronpull.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/1999568/
 127.0.0.1 a2rf9er0.bossbaba.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1999567/
@@ -8396,6 +8397,7 @@
 127.0.0.1 alyandthevalley.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978574/
 127.0.0.1 alopecinhaircare.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978558/
 127.0.0.1 allmed-stg.pl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978535/
+127.0.0.1 ali.alabri.one #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978533/
 127.0.0.1 alexiabioconsult.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978514/
 127.0.0.1 alewitz.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978505/
 127.0.0.1 akprf.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1978500/
@@ -30313,4 +30315,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30314
+# Number of entries: 30316
