@@ -1,4 +1,16 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 expressots.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076710/
+127.0.0.1 evworks.com.my #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076709/
+127.0.0.1 evanalenceria.es #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076644/
+127.0.0.1 eurofarb.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076565/
+127.0.0.1 etipit.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076564/
+127.0.0.1 sqxafktl.galiteracycomm.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2076563/
+127.0.0.1 galiteracycomm.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2076562/
+127.0.0.1 esstsas.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076560/
+127.0.0.1 esjaem.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076557/
+127.0.0.1 amt2-city.club #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2076556/
+127.0.0.1 aveltora.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2076555/
+127.0.0.1 system2-city.club #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2076554/
 127.0.0.1 equalopportunitygivers.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076553/
 127.0.0.1 fx9abqpt.homestudioconnection.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2076547/
 127.0.0.1 enkafood.eu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2076530/
@@ -9136,6 +9148,7 @@
 127.0.0.1 metricsdataapi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1971353/
 127.0.0.1 zn.8-hhh.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1971071/
 127.0.0.1 8-hhh.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1971072/
+127.0.0.1 mutualamba.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971268/
 127.0.0.1 istonebath.com.ua #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971242/
 127.0.0.1 blackboxroyalties.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1971196/
 127.0.0.1 frame-kite.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/1971176/
@@ -30673,4 +30686,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30674
+# Number of entries: 30687
