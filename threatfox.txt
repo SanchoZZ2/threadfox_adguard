@@ -1,4 +1,14 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 jeanschmith.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077743/
+127.0.0.1 jayliebs.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077742/
+127.0.0.1 qy.batera78.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2077723/
+127.0.0.1 batera78.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2077724/
+127.0.0.1 y.kli08.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2077721/
+127.0.0.1 t.barudak288.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2077722/
+127.0.0.1 ja-automoveis.pt #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077719/
+127.0.0.1 iyaoya.cn #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077710/
+127.0.0.1 www.atomicai.ch #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2077709/
+127.0.0.1 isolir.mactel.co.id #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077707/
 127.0.0.1 xn--37-vlcinlnji.xn--p1ai #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077702/
 127.0.0.1 xn--57-mlcadlk2aclvamo.xn--p1ai #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077703/
 127.0.0.1 yaava.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077704/
@@ -32956,4 +32966,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 32957
+# Number of entries: 32967
