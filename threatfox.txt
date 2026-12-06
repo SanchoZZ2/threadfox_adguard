@@ -1,4 +1,12 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 namman.org #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078122/
+127.0.0.1 myb.programas-kitdigital.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078121/
+127.0.0.1 w3bj0xp2.hookupbuzz.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2078117/
+127.0.0.1 mitchshlensky.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078112/
+127.0.0.1 t.kty4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078110/
+127.0.0.1 cm.batera78.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078111/
+127.0.0.1 mikaelahunt.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078109/
+127.0.0.1 massage27a.ch #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078102/
 127.0.0.1 lujosloscoches.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077803/
 127.0.0.1 loveisministries.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077797/
 127.0.0.1 lisadaemusic.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2077796/
@@ -32976,4 +32984,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 32977
+# Number of entries: 32985
