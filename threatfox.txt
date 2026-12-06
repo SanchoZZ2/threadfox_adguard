@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 reviews.techinpack.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078697/
+127.0.0.1 repassesbr.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078696/
+127.0.0.1 up.baton69.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078694/
+127.0.0.1 baton69.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078695/
+127.0.0.1 renoveacabamentos.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078692/
+127.0.0.1 epaper.asroypratidin.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2078667/
+127.0.0.1 recogesrl.it #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078666/
 127.0.0.1 recimass.cl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078665/
 127.0.0.1 5gxf4kyd.forevergemstones.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2078657/
 127.0.0.1 rebeccaparry.co.uk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078656/
@@ -33150,4 +33157,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 33151
+# Number of entries: 33158
