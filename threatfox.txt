@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 digitalkristi.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075724/
+127.0.0.1 dgc-audio.greensignal.srv.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075722/
+127.0.0.1 dftp.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075721/
+127.0.0.1 dev.ecourbo.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075720/
+127.0.0.1 demengroup.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075713/
+127.0.0.1 deltadrone.com.br #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075710/
+127.0.0.1 deegaanbile.org #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075705/
 127.0.0.1 dean.stugray.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075703/
 127.0.0.1 darts.peecee-kaffee.be #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075699/
 127.0.0.1 dalesigns.co.uk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2075698/
@@ -30630,4 +30637,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30631
+# Number of entries: 30638
