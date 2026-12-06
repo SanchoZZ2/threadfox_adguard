@@ -1,4 +1,142 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 unotogether.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077718/
+127.0.0.1 tunotogether.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077720/
+127.0.0.1 1.slavaprikolov.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2077729/
+127.0.0.1 4.slavaprikolov.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2077730/
+127.0.0.1 5.slavaprikolov.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2077731/
+127.0.0.1 opolo1.com #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077732/
+127.0.0.1 opolo2.com #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077733/
+127.0.0.1 arxivismssmsuz.click #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077734/
+127.0.0.1 cdn.cdnflux.xyz #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077737/
+127.0.0.1 jenavps.site #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077738/
+127.0.0.1 vpn-online-free.click #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077739/
+127.0.0.1 vpn-online-free-click.pages.dev #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2077740/
+127.0.0.1 kvartavpn.online #payload_delivery, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2077741/
+127.0.0.1 audit.zenlinkrtu.cc #botnet_cc https://threatfox.abuse.ch/ioc/2077750/
+127.0.0.1 llm.irongatepfs.cc #botnet_cc https://threatfox.abuse.ch/ioc/2077751/
+127.0.0.1 ipapi.click #botnet_cc https://threatfox.abuse.ch/ioc/2077752/
+127.0.0.1 furinaraw.tech #payload_delivery https://threatfox.abuse.ch/ioc/2077760/
+127.0.0.1 vmware-update.org #botnet_cc, elf.auto_color, Auto-Color https://threatfox.abuse.ch/ioc/2077873/
+127.0.0.1 89625c26.click #botnet_cc https://threatfox.abuse.ch/ioc/2077896/
+127.0.0.1 88f426f3.click #botnet_cc https://threatfox.abuse.ch/ioc/2077888/
+127.0.0.1 adorefashionaccessories.com #botnet_cc https://threatfox.abuse.ch/ioc/2077913/
+127.0.0.1 ratedbronzecrafts.com #botnet_cc https://threatfox.abuse.ch/ioc/2077915/
+127.0.0.1 florabrocuisine.com #botnet_cc https://threatfox.abuse.ch/ioc/2077916/
+127.0.0.1 brightfuturedev.surf #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078119/
+127.0.0.1 celestialtechdev.surf #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078120/
+127.0.0.1 tunnel8.caretempo.today #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2078137/
+127.0.0.1 relay0.thrive-tools.today #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2078138/
+127.0.0.1 notunhut.com #payload_delivery https://threatfox.abuse.ch/ioc/2078150/
+127.0.0.1 disab.se #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078151/
+127.0.0.1 ashwingane.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078152/
+127.0.0.1 macknightsafety.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078153/
+127.0.0.1 gve.emb.mybluehost.me #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2078154/
+127.0.0.1 printhustle.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078254/
+127.0.0.1 rate-limited-proxy-74-125-151-100.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078253/
+127.0.0.1 7.123.187.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078252/
+127.0.0.1 185.162.175.207.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078251/
+127.0.0.1 61.194.234.8.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078250/
+127.0.0.1 144.255.194.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078249/
+127.0.0.1 247.216.184.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078248/
+127.0.0.1 200.146.13.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078247/
+127.0.0.1 79-139-155-60.dynamic.spd-mgts.ru #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078246/
+127.0.0.1 228.169.173.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078245/
+127.0.0.1 8.23.145.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078244/
+127.0.0.1 235.96.154.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078243/
+127.0.0.1 vmi3727218.contaboserver.net #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078242/
+127.0.0.1 27.218.163.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078241/
+127.0.0.1 28.22.163.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078240/
+127.0.0.1 rate-limited-proxy-74-125-151-110.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078239/
+127.0.0.1 133.178.62.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078238/
+127.0.0.1 108.117.14.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078237/
+127.0.0.1 a4d39b522e.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078236/
+127.0.0.1 b4ed9564d2.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078235/
+127.0.0.1 d9fc35a06b.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078234/
+127.0.0.1 b37662257c.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078233/
+127.0.0.1 crawl-149-56-150-112.dataproviderbot.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078232/
+127.0.0.1 220.241.78.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078231/
+127.0.0.1 78.28.62.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078230/
+127.0.0.1 google-proxy-66-102-6-65.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078229/
+127.0.0.1 google-proxy-66-102-6-77.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078228/
+127.0.0.1 154.214.136.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078227/
+127.0.0.1 108.121.229.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078226/
+127.0.0.1 36.174.139.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078225/
+127.0.0.1 rate-limited-proxy-66-249-89-230.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078224/
+127.0.0.1 42.244.154.104.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078223/
+127.0.0.1 217.194.114.136.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078222/
+127.0.0.1 174.236.189.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078221/
+127.0.0.1 75.230.175.207.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078220/
+127.0.0.1 jihicoby.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078219/
+127.0.0.1 nufovefu.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078218/
+127.0.0.1 zpjzs29139.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078217/
+127.0.0.1 befysobi.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078216/
+127.0.0.1 fawalito.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078215/
+127.0.0.1 vesimubu.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078214/
+127.0.0.1 solyq90254.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078213/
+127.0.0.1 qynyjubu.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078212/
+127.0.0.1 248.48.38.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078211/
+127.0.0.1 84.44.233.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078210/
+127.0.0.1 qymesowi.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078209/
+127.0.0.1 164.143.148.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078208/
+127.0.0.1 glidc33191.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078207/
+127.0.0.1 qsx2qhbac2.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078206/
+127.0.0.1 yp35yy0ge8.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078205/
+127.0.0.1 cb2uhdu3ax.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078204/
+127.0.0.1 fagedo.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078203/
+127.0.0.1 wysixo.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078202/
+127.0.0.1 rate-limited-proxy-66-249-89-231.google.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078201/
+127.0.0.1 uwvty59941.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078200/
+127.0.0.1 lalyto.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078199/
+127.0.0.1 149.115.148.146.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078198/
+127.0.0.1 56.87.211.130.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078197/
+127.0.0.1 pricelist.mikelcoffee.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078196/
+127.0.0.1 zyhipewe.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078195/
+127.0.0.1 vqruf35831.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078194/
+127.0.0.1 node2-scan.casa-hpc.ruhr-uni-bochum.de #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078193/
+127.0.0.1 foqinini.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078192/
+127.0.0.1 wafyqaro.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078191/
+127.0.0.1 dnowh32959.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078190/
+127.0.0.1 kanemopo.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078189/
+127.0.0.1 ingjivvjrt.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078188/
+127.0.0.1 bbvsp40884.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078187/
+127.0.0.1 xpai5ejuhe.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078186/
+127.0.0.1 fegyqi.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078185/
+127.0.0.1 pegomeli.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078184/
+127.0.0.1 47.174.78.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078183/
+127.0.0.1 4.141.251.23.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078182/
+127.0.0.1 ecctb09573.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078181/
+127.0.0.1 pewfw71156.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078180/
+127.0.0.1 lkb9326q64.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078179/
+127.0.0.1 28.224.200.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078178/
+127.0.0.1 knpko17278.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078177/
+127.0.0.1 kujefiby.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078176/
+127.0.0.1 tycalubi.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078175/
+127.0.0.1 fapekuse.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078174/
+127.0.0.1 95lonely.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078173/
+127.0.0.1 txymli7njr.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078172/
+127.0.0.1 vyzacifo.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078171/
+127.0.0.1 sfla8c9zej.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078170/
+127.0.0.1 static.19.141.105.178.clients.your-server.de #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078169/
+127.0.0.1 h3cftshikb.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078168/
+127.0.0.1 hewyxolu.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078167/
+127.0.0.1 nellyazure.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078166/
+127.0.0.1 sapphire914.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078165/
+127.0.0.1 bnavj38645.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078164/
+127.0.0.1 pokesepa.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078163/
+127.0.0.1 afldi60980.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078162/
+127.0.0.1 wcaizj4p0v.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078161/
+127.0.0.1 159.226.151.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078160/
+127.0.0.1 faintkasey.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078159/
+127.0.0.1 pevara.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078158/
+127.0.0.1 ec2-13-221-217-253.compute-1.amazonaws.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078157/
+127.0.0.1 p0rpzc4t39.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078156/
+127.0.0.1 zfkvq48515.workers.dev #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078155/
+127.0.0.1 km.batera78.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078136/
+127.0.0.1 polls.nov-rada.gov.ua #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078135/
+127.0.0.1 podologie-klinkert.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078134/
+127.0.0.1 recrent.beer #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2078132/
+127.0.0.1 pir2.com.au #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078131/
+127.0.0.1 pateldentalclinic.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078130/
 127.0.0.1 namman.org #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078122/
 127.0.0.1 myb.programas-kitdigital.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078121/
 127.0.0.1 w3bj0xp2.hookupbuzz.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2078117/
@@ -7510,6 +7648,8 @@
 127.0.0.1 instrumentoukulele.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015711/
 127.0.0.1 instrumentovioloncelo.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015712/
 127.0.0.1 instrumentoxilofone.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015713/
+127.0.0.1 instrumentocongas.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015684/
+127.0.0.1 instrumentocorneta.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015685/
 127.0.0.1 instrumentocorno.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015686/
 127.0.0.1 instrumentocravo.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015687/
 127.0.0.1 instrumentodjembe.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015688/
@@ -7527,8 +7667,6 @@
 127.0.0.1 instrumentocastanhola.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015681/
 127.0.0.1 instrumentocavaquinho.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015682/
 127.0.0.1 instrumentoclarinete.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015683/
-127.0.0.1 instrumentocongas.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015684/
-127.0.0.1 instrumentocorneta.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015685/
 127.0.0.1 instrumentocello.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015667/
 127.0.0.1 instrumentoguitarra.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015668/
 127.0.0.1 instrumentoviolino.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015669/
@@ -9723,6 +9861,7 @@
 127.0.0.1 astp.africa.com #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1977890/
 127.0.0.1 blanctestarossa.us.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1977848/
 127.0.0.1 osribarice.edu.rs #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1977654/
+127.0.0.1 ezybrew.com.au #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1977481/
 127.0.0.1 konopicesko.cz #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1977203/
 127.0.0.1 dreambot.cc #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1977081/
 127.0.0.1 jagexlauncher.net #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1977082/
@@ -12798,6 +12937,7 @@
 127.0.0.1 xynero.xyz #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1934245/
 127.0.0.1 mesa-zaimmuen.life #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1934188/
 127.0.0.1 vrdx99th.bet313.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1934167/
+127.0.0.1 tambortec.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1934135/
 127.0.0.1 bet303iran.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1933940/
 127.0.0.1 registrabrasilreurb.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1933686/
 127.0.0.1 malditopiano.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1933519/
@@ -13945,6 +14085,7 @@
 127.0.0.1 3f0pppyh.impressiveaudiotint.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926129/
 127.0.0.1 impressiveaudiotint.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926128/
 127.0.0.1 skaedbraearaquiet.life #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1926127/
+127.0.0.1 eastnegev.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1926045/
 127.0.0.1 7vewgb63.anodynedenver.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926041/
 127.0.0.1 wijhyjxf.culbertplumbingllc.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926037/
 127.0.0.1 klgkenm0.en-belly--flush.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926035/
@@ -32984,4 +33125,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 32985
+# Number of entries: 33126
