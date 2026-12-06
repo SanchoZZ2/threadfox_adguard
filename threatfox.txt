@@ -1,4 +1,13 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 puntakana.dcusp.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078401/
+127.0.0.1 publica.w3i.app #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078400/
+127.0.0.1 przychodniavivet.pl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078274/
+127.0.0.1 przychodnia-saluber.pl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078273/
+127.0.0.1 xc.batera78.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078272/
+127.0.0.1 c.kli08.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078270/
+127.0.0.1 bsu.barudak288.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078271/
+127.0.0.1 profi-therm.ro #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078264/
+127.0.0.1 pro.prd.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078263/
 127.0.0.1 unotogether.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077718/
 127.0.0.1 tunotogether.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2077720/
 127.0.0.1 1.slavaprikolov.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2077729/
@@ -3118,6 +3127,7 @@
 127.0.0.1 satdevinfo.org #botnet_cc https://threatfox.abuse.ch/ioc/2054760/
 127.0.0.1 webrobt.org #payload_delivery https://threatfox.abuse.ch/ioc/2054762/
 127.0.0.1 futuregreenpower.org #botnet_cc https://threatfox.abuse.ch/ioc/2054763/
+127.0.0.1 oinret.sbs #payload_delivery https://threatfox.abuse.ch/ioc/2054793/
 127.0.0.1 fastframe.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2055427/
 127.0.0.1 nohuonline88.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2055419/
 127.0.0.1 q35ly8yz.aafikungge.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2055208/
@@ -14588,6 +14598,7 @@
 127.0.0.1 sjyur55n.jurni.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918184/
 127.0.0.1 mslynn48.bosskayseri.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918156/
 127.0.0.1 kanbeck.de #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918101/
+127.0.0.1 privatehub.icu #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1918067/
 127.0.0.1 madiskartemoms.ph #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918039/
 127.0.0.1 aaomm.org.ar #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918003/
 127.0.0.1 velvetcairn.com #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1917988/
@@ -33125,4 +33136,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 33126
+# Number of entries: 33137
