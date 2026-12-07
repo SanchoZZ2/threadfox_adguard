@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 tantaiebanista.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2079297/
+127.0.0.1 swiss-vip-escort.ch #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2079289/
+127.0.0.1 survey.olivegardenhotel.gr #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2079039/
+127.0.0.1 sunt.co.mz #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2079037/
+127.0.0.1 v6.baton69.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2078868/
+127.0.0.1 elsvanwijnen.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078859/
+127.0.0.1 story.greentouchpicture.eu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078858/
 127.0.0.1 42.179.186.35.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2078857/
 127.0.0.1 stbeet.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078856/
 127.0.0.1 spgn161.ru #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2078832/
@@ -2735,11 +2742,9 @@
 127.0.0.1 8q09tpz4.brusselsmeu.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060799/
 127.0.0.1 brusselsmeu.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060798/
 127.0.0.1 n91rzcj7.asiapacificcircle.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060789/
-127.0.0.1 asiapacificcircle.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060788/
 127.0.0.1 nacaomalungos.com.br #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060785/
 127.0.0.1 xu8efgda.awomenfoundation.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060784/
 127.0.0.1 artoftheseas.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060783/
-127.0.0.1 awomenfoundation.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060782/
 127.0.0.1 adore.az #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060710/
 127.0.0.1 s.jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060708/
 127.0.0.1 jp113.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060709/
@@ -2748,17 +2753,10 @@
 127.0.0.1 berzob.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060701/
 127.0.0.1 berkshiregoldandsilversmith.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060700/
 127.0.0.1 o1bic7bd.bruceploitation-collector.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060690/
-127.0.0.1 alphaptandrehab.info #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2060685/
-127.0.0.1 myblackman.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2060686/
-127.0.0.1 oliglass.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2060687/
-127.0.0.1 suddigaralivenews.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2060688/
-127.0.0.1 tasmehfederal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2060689/
-127.0.0.1 bruceploitation-collector.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060683/
 127.0.0.1 1000awesomethingsaboutgolf.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2060677/
 127.0.0.1 yz1g4mpb.austinaccuratemovers.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060675/
 127.0.0.1 wmepjarz.artiglobe.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060674/
 127.0.0.1 artiglobe.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060673/
-127.0.0.1 austinaccuratemovers.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060672/
 127.0.0.1 realgarmenhir.info #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2060642/
 127.0.0.1 k.idx68.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060540/
 127.0.0.1 qg.badar99.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060541/
@@ -2767,13 +2765,11 @@
 127.0.0.1 rc.caisse-desecoles.fit #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2060501/
 127.0.0.1 feed.meihu365.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2060502/
 127.0.0.1 kivydt20.bridalsolutionslansing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060486/
-127.0.0.1 bridalsolutionslansing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060485/
 127.0.0.1 data.clusterbeacon.cc #botnet_cc, win.amatera, Amatera https://threatfox.abuse.ch/ioc/2060419/
 127.0.0.1 pkg.ashwick.cc #botnet_cc, win.amatera, Amatera https://threatfox.abuse.ch/ioc/2060420/
 127.0.0.1 rrxhrbwh.attachmentmama.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060471/
 127.0.0.1 hzo4w1nt.arthousepenistone.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060470/
 127.0.0.1 arthousepenistone.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060469/
-127.0.0.1 attachmentmama.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060468/
 127.0.0.1 59dxm2mu.bencaballero.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060458/
 127.0.0.1 bencaballero.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060457/
 127.0.0.1 d.idx68.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2060417/
@@ -2785,14 +2781,12 @@
 127.0.0.1 www.scoopsquadco.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2060132/
 127.0.0.1 www.jett.sk #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2060133/
 127.0.0.1 hihihi.himysilkz.one #botnet_cc https://threatfox.abuse.ch/ioc/2060416/
-127.0.0.1 www.mortgubinmd.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060157/
 127.0.0.1 1xvezvsb.brglesitta.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060145/
 127.0.0.1 brglesitta.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060144/
 127.0.0.1 jonepxrl.atelierpetworth.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060111/
 127.0.0.1 mh5qonx9.argyllanimalaid.org.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060110/
 127.0.0.1 argyllanimalaid.org.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060109/
 127.0.0.1 o0ixv6i5.beccatee.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060108/
-127.0.0.1 atelierpetworth.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060081/
 127.0.0.1 beccatee.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2060080/
 127.0.0.1 orbitlinux.org #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2059778/
 127.0.0.1 globallinux.org #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2059779/
@@ -2806,8 +2800,6 @@
 127.0.0.1 vivid-sail-badger-zoor.pro #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2059699/
 127.0.0.1 daisktroalpreoa.pro #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2059694/
 127.0.0.1 duptruiisdusky.pro #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2059695/
-127.0.0.1 washkostg.wpengine.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059651/
-127.0.0.1 madjewellery.co.nz #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059650/
 127.0.0.1 guard.maplegrid.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059588/
 127.0.0.1 prod.fitplay.today #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059589/
 127.0.0.1 init.elm-play.today #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2059590/
@@ -2816,10 +2808,8 @@
 127.0.0.1 y0ajd5l1.brawleyfeedtheneed.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059645/
 127.0.0.1 4bp9mi2n.bali-climbing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059644/
 127.0.0.1 bali-climbing.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059641/
-127.0.0.1 brawleyfeedtheneed.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059640/
 127.0.0.1 gukgs8gl.aafimabume.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059600/
 127.0.0.1 xwr4ikzv.aafimerangin.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059599/
-127.0.0.1 aafimerangin.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059587/
 127.0.0.1 aafimabume.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059586/
 127.0.0.1 theinternetwasamistake.fun #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2059575/
 127.0.0.1 probablyavirus.fun #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2059576/
@@ -2843,9 +2833,7 @@
 127.0.0.1 cnzp90qm.aafimuarojambi.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059449/
 127.0.0.1 aafimuarojambi.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059448/
 127.0.0.1 kiefmr5t.aafimaruwai.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059411/
-127.0.0.1 aafimaruwai.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059410/
 127.0.0.1 fxduts0y.aafilugom.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059409/
-127.0.0.1 aafilugom.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059408/
 127.0.0.1 radiolaria.website #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2059394/
 127.0.0.1 reserve-proxy1.club #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2059393/
 127.0.0.1 mukkik.forum #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2059391/
@@ -2855,7 +2843,6 @@
 127.0.0.1 vu.badai776.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2059385/
 127.0.0.1 8euldiqo.aafilangsa.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059354/
 127.0.0.1 aafilangsa.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059352/
-127.0.0.1 luyohomecareservices.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2059343/
 127.0.0.1 j6j9nyql.aafimopi.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2058219/
 127.0.0.1 aafimopi.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2058168/
 127.0.0.1 cfz4c1d5.aafimanggame.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2058103/
@@ -5816,7 +5803,6 @@
 127.0.0.1 www.cbdpurereview.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2034559/
 127.0.0.1 aaswjobstaging.wpenginepowered.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2034560/
 127.0.0.1 eyeconsultants.ae #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2034561/
-127.0.0.1 klearly.eu #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2034562/
 127.0.0.1 zh.ankapaito.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2034574/
 127.0.0.1 qwp.asah189.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2034575/
 127.0.0.1 cuminperistyle.net #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2034551/
@@ -6361,45 +6347,26 @@
 127.0.0.1 ular.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030761/
 127.0.0.1 yd.arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030760/
 127.0.0.1 gwfshj13.zodi.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030705/
-127.0.0.1 re.arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030696/
 127.0.0.1 v.gg180.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030691/
-127.0.0.1 kl.apibet99.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030689/
-127.0.0.1 d1.arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030690/
-127.0.0.1 p.gg180.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030684/
 127.0.0.1 gg180.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030685/
-127.0.0.1 gug.anka69.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030680/
-127.0.0.1 ie.arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030673/
 127.0.0.1 udap.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030671/
-127.0.0.1 ugo.arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030624/
 127.0.0.1 arema39.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030625/
 127.0.0.1 79oafpn7.zere.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030579/
-127.0.0.1 pa.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030555/
 127.0.0.1 ynq.adg.mybluehost.me #payload_delivery https://threatfox.abuse.ch/ioc/2030468/
-127.0.0.1 jl.apibet99.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030464/
-127.0.0.1 j4u.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030465/
 127.0.0.1 texbo.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030459/
-127.0.0.1 uy.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030452/
 127.0.0.1 mile.decarbonisesa.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2030420/
 127.0.0.1 lord.decarbonisesa.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2030421/
 127.0.0.1 gray.decarbonisesa.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2030422/
-127.0.0.1 wp.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030373/
 127.0.0.1 selenitehammam.info #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2030361/
-127.0.0.1 weatherevent.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2030337/
-127.0.0.1 qa.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030331/
 127.0.0.1 qbbq51d6.zenzy.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030325/
 127.0.0.1 qqvictory888.co #botnet_cc, win.njrat, Bladabindi, Lime-Worm https://threatfox.abuse.ch/ioc/2030226/
 127.0.0.1 kernelscv.cfd #botnet_cc, win.mops_stealer, MopsStealer https://threatfox.abuse.ch/ioc/2030225/
 127.0.0.1 silversummit.cfd #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2030221/
-127.0.0.1 pv.araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030219/
-127.0.0.1 araytoto.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030220/
 127.0.0.1 telun.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2030218/
-127.0.0.1 bj.apibet99.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030217/
 127.0.0.1 globalnick.com #payload_delivery https://threatfox.abuse.ch/ioc/2030169/
 127.0.0.1 sigmon-zz.mom #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2030158/
 127.0.0.1 xiongying990kk099.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2030159/
 127.0.0.1 wooocommerce.shopping #payload_delivery, win.remus, Remus https://threatfox.abuse.ch/ioc/2030160/
-127.0.0.1 z.gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030164/
-127.0.0.1 wl.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2030165/
 127.0.0.1 klopasnarhia.cc #botnet_cc https://threatfox.abuse.ch/ioc/2030148/
 127.0.0.1 vuchicpidar.cc #botnet_cc https://threatfox.abuse.ch/ioc/2030149/
 127.0.0.1 hulahoopproft.cc #botnet_cc https://threatfox.abuse.ch/ioc/2030150/
@@ -6431,206 +6398,14 @@
 127.0.0.1 idp24news.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029880/
 127.0.0.1 hldesigners.pt #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029881/
 127.0.0.1 www.womenscollegekolkata.in #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029882/
-127.0.0.1 bi.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029889/
-127.0.0.1 t4.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029862/
 127.0.0.1 alert.bakerypark51.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2029853/
 127.0.0.1 hz0pdzsw.zayce.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029852/
 127.0.0.1 tasma.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029851/
-127.0.0.1 sherwoodforestatlanta.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029803/
-127.0.0.1 siachenglacier.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029804/
-127.0.0.1 silentfilm.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029805/
-127.0.0.1 smartbull.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029806/
-127.0.0.1 socialstark.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029807/
-127.0.0.1 spreckels.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029808/
-127.0.0.1 srsinfotechbns.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029809/
-127.0.0.1 stronybiznes.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029810/
-127.0.0.1 studentsnepal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029811/
-127.0.0.1 subjectivisten.nl #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029812/
-127.0.0.1 suburbanapologist.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029813/
-127.0.0.1 sunubuzzsn.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029814/
-127.0.0.1 sunvoyage.com.ua #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029815/
-127.0.0.1 talkingteenage.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029816/
-127.0.0.1 technobrando.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029817/
-127.0.0.1 texassky.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029818/
-127.0.0.1 thehakevent.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029819/
-127.0.0.1 topbrasiltur.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029820/
-127.0.0.1 ttweakmaps.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029821/
-127.0.0.1 uk88eu.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029822/
-127.0.0.1 vic88.vc #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029823/
-127.0.0.1 visitakagera.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029824/
-127.0.0.1 voltizopk.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029825/
-127.0.0.1 whitelotusdigital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029826/
-127.0.0.1 worldsmostexpensivedoctor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029827/
-127.0.0.1 wtdc.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029828/
-127.0.0.1 yalla-shoof.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029829/
-127.0.0.1 youmobile.com.pk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029830/
-127.0.0.1 z-taraz.kz #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029831/
 127.0.0.1 zalonku.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029832/
-127.0.0.1 zanetor.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029833/
-127.0.0.1 zimensa.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029834/
-127.0.0.1 zpublicidade.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029835/
-127.0.0.1 zs-kolodeje.cz #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029836/
-127.0.0.1 manzeal.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029761/
-127.0.0.1 masfiresafetyesg.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029762/
-127.0.0.1 maxximusservicos.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029763/
-127.0.0.1 medilinkuk.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029764/
-127.0.0.1 mesotheliomahelp.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029765/
-127.0.0.1 metrodakar.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029766/
-127.0.0.1 mindbodyswag.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029767/
-127.0.0.1 mosttic.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029768/
-127.0.0.1 motwani-orthopedic-dental.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029769/
-127.0.0.1 nairobilawmonthly.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029770/
-127.0.0.1 naturalhealthscam.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029771/
-127.0.0.1 needsolver.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029772/
-127.0.0.1 nutshelladvertising.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029773/
-127.0.0.1 nyotacapital.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029774/
-127.0.0.1 olamiccutlery.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029775/
-127.0.0.1 ominst.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029776/
-127.0.0.1 onlinecasinosolution.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029777/
-127.0.0.1 oozlemedia.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029778/
-127.0.0.1 palominobrands.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029779/
-127.0.0.1 planesmart.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029780/
-127.0.0.1 poltekkes-denpasar.ac.id #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029781/
-127.0.0.1 prayervibe.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029782/
-127.0.0.1 prediksijitu.co #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029783/
-127.0.0.1 programacionlineal.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029784/
-127.0.0.1 provoles.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029785/
-127.0.0.1 quadrant.co.id #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029786/
-127.0.0.1 ra-sl.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029787/
-127.0.0.1 rahawater.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029788/
-127.0.0.1 rahnamoon.ir #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029789/
-127.0.0.1 rbsland.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029790/
-127.0.0.1 revoluplast.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029791/
-127.0.0.1 ritikasystems.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029792/
-127.0.0.1 rozisbeauty.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029793/
-127.0.0.1 rsbwindsor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029794/
-127.0.0.1 rushfitness.co.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029795/
-127.0.0.1 sallacomunicacao.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029796/
-127.0.0.1 saluteplus.eu #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029797/
-127.0.0.1 saporedelsapere.it #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029798/
-127.0.0.1 sasthapurihotels.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029799/
-127.0.0.1 season21.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029800/
-127.0.0.1 shakuntlahospital.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029801/
-127.0.0.1 shalimargame.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029802/
-127.0.0.1 funbites.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029718/
-127.0.0.1 fundsonline.org.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029719/
-127.0.0.1 funnypost.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029720/
-127.0.0.1 gajah1999.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029721/
-127.0.0.1 gasthaus-valentins.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029722/
-127.0.0.1 gbs4u.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029723/
-127.0.0.1 geojason.info #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029724/
-127.0.0.1 girlyblogger.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029725/
-127.0.0.1 gluten-freeonline.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029726/
-127.0.0.1 gossipcenters.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029727/
-127.0.0.1 gossipguru.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029728/
-127.0.0.1 greguide.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029729/
-127.0.0.1 growpactkenya.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029730/
-127.0.0.1 gundemadana.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029731/
-127.0.0.1 hansbauergallery.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029732/
-127.0.0.1 hd88us.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029733/
-127.0.0.1 heartomenal.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029734/
-127.0.0.1 heliopolis.la #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029735/
-127.0.0.1 ibach.at #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029736/
-127.0.0.1 ibmsms.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029737/
-127.0.0.1 ifttreinamentos.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029738/
-127.0.0.1 ilmupengetahuan.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029739/
-127.0.0.1 imperialnj.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029740/
-127.0.0.1 inclusion-factory.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029741/
-127.0.0.1 infostor.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029742/
-127.0.0.1 ingade-reporting.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029743/
-127.0.0.1 insr4u.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029744/
-127.0.0.1 interworldradio.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029745/
-127.0.0.1 itcombine.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029746/
-127.0.0.1 jewishindependent.ca #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029747/
-127.0.0.1 kasurnet.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029748/
-127.0.0.1 katelascensori.it #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029749/
-127.0.0.1 kursymov.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029750/
-127.0.0.1 lalaji24x7.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029751/
-127.0.0.1 landrecords.co.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029752/
-127.0.0.1 lciit.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029753/
-127.0.0.1 lectormx.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029754/
-127.0.0.1 lffs.eu #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029755/
-127.0.0.1 loveheals.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029756/
-127.0.0.1 lovelolablog.info #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029757/
-127.0.0.1 lu88za.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029758/
-127.0.0.1 lutahamutuk.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029759/
-127.0.0.1 makassartoday.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029760/
-127.0.0.1 beyondinfluence.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029679/
-127.0.0.1 bioplanett.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029680/
-127.0.0.1 blog-tw.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029681/
-127.0.0.1 braidingdiscountafrican.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029682/
-127.0.0.1 cafedelmuseo.cl #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029683/
-127.0.0.1 calgaryselect.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029684/
-127.0.0.1 candido.org.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029685/
-127.0.0.1 candinoiran.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029686/
-127.0.0.1 catinatreerescue.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029687/
-127.0.0.1 celebsmedia.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029688/
-127.0.0.1 cinevicio.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029689/
-127.0.0.1 clicks4home.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029690/
-127.0.0.1 cocoona.ae #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029691/
-127.0.0.1 crewdisquantified.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029692/
-127.0.0.1 cthistoryonline.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029693/
-127.0.0.1 cwbiancavoyage.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029694/
-127.0.0.1 decadgarden.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029695/
-127.0.0.1 dedalord.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029696/
-127.0.0.1 deerduckbistro.com.au #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029697/
-127.0.0.1 delhidanceacademy.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029698/
-127.0.0.1 deqemezmur.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029699/
-127.0.0.1 dewebsign.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029700/
-127.0.0.1 dlv-online.de #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029701/
-127.0.0.1 dowsstrike2045.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029702/
-127.0.0.1 dreyuphangencel.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029703/
-127.0.0.1 drlesterpereira.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029704/
-127.0.0.1 entrenasalud.es #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029705/
-127.0.0.1 enviroent.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029706/
-127.0.0.1 epicspoon.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029707/
-127.0.0.1 escuelasarmientolora.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029708/
-127.0.0.1 essaywriter.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029709/
-127.0.0.1 ethicsplusuae.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029710/
-127.0.0.1 evangelion-ec.me #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029711/
-127.0.0.1 febacam.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029712/
-127.0.0.1 fernan.com.es #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029713/
-127.0.0.1 fhoto.co.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029714/
-127.0.0.1 fijucy.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029715/
-127.0.0.1 fm88q.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029716/
-127.0.0.1 forhappybirthday.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029717/
-127.0.0.1 11bett.jpn.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029654/
-127.0.0.1 789club-3.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029655/
-127.0.0.1 789club-4.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029656/
-127.0.0.1 789club-7.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029657/
-127.0.0.1 aakanshatourist.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029658/
-127.0.0.1 abbottabadonline.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029659/
-127.0.0.1 abnnews.co.uk #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029660/
-127.0.0.1 acontentbox.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029661/
-127.0.0.1 affordablerealestateinvestments.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029662/
-127.0.0.1 afig-sud.fr #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029663/
-127.0.0.1 agroindustriales.com.mx #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029664/
-127.0.0.1 ajmohan.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029665/
-127.0.0.1 alexbratty.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029666/
-127.0.0.1 allbrandsonsale.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029667/
-127.0.0.1 americanclayworks.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029668/
-127.0.0.1 amorimcoutinho.com.br #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029669/
-127.0.0.1 angreal.info #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029670/
-127.0.0.1 anrsiege.fr #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029671/
-127.0.0.1 aonenewstv.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029672/
-127.0.0.1 aprimehealth.in #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029673/
-127.0.0.1 art7.fm #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029674/
-127.0.0.1 availablelearnerships.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029675/
-127.0.0.1 bangaloreglamour.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029676/
-127.0.0.1 berkabar.co #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029677/
-127.0.0.1 bestspiral.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029678/
 127.0.0.1 raster15.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/2029649/
-127.0.0.1 l.gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029644/
-127.0.0.1 thr.apibet99.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029641/
 127.0.0.1 apibet99.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029642/
-127.0.0.1 bs.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029643/
-127.0.0.1 d3.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029624/
-127.0.0.1 o2.aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029614/
-127.0.0.1 aradi777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029615/
 127.0.0.1 static.wanderreef37.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2029607/
 127.0.0.1 osira.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029606/
-127.0.0.1 k.gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029603/
-127.0.0.1 dux.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029604/
 127.0.0.1 1n060nam.zalfa.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029569/
 127.0.0.1 approval-tangem.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2029556/
 127.0.0.1 approve-tangem.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2029557/
@@ -6644,8 +6419,6 @@
 127.0.0.1 session-tangem.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2029565/
 127.0.0.1 verification-tangem.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2029566/
 127.0.0.1 verifying-tangem.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2029567/
-127.0.0.1 v9.apaljitu.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029551/
-127.0.0.1 fot.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029552/
 127.0.0.1 dpctech.net #botnet_cc https://threatfox.abuse.ch/ioc/2028692/
 127.0.0.1 exportrelay.net #payload_delivery, elf.xmrig, XMRIG https://threatfox.abuse.ch/ioc/2028975/
 127.0.0.1 sibel.sbs #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2028990/
@@ -6661,27 +6434,14 @@
 127.0.0.1 www.devjyotghoshal.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029538/
 127.0.0.1 888to.fit #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029539/
 127.0.0.1 777locc.online #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2029540/
-127.0.0.1 nv.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029530/
-127.0.0.1 w.gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029523/
-127.0.0.1 inn.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029497/
 127.0.0.1 ometv.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029490/
-127.0.0.1 xp.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029478/
 127.0.0.1 6ek8lbik.sagex.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029444/
-127.0.0.1 aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029443/
-127.0.0.1 wl.apaljitu.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029441/
-127.0.0.1 k0f.aprendizajeeslibertad.cl #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029442/
-127.0.0.1 u.gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029341/
-127.0.0.1 gg018.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029342/
-127.0.0.1 c4.appel88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029343/
 127.0.0.1 olmax.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029297/
 127.0.0.1 holtfarmersmarket.org #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2029198/
-127.0.0.1 ra.appel88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029096/
-127.0.0.1 o.geng7.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2029003/
 127.0.0.1 c911rjp1.ruhus.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2029000/
 127.0.0.1 nunza.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028993/
 127.0.0.1 webrtwtre22.cc #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2028989/
 127.0.0.1 schneemann.cfd #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028987/
-127.0.0.1 appel88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2028985/
 127.0.0.1 p9z5yvie.rodac.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028978/
 127.0.0.1 nordo.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028970/
 127.0.0.1 2q942xck.rochi.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028930/
@@ -6691,7 +6451,6 @@
 127.0.0.1 microsoftoffice365.macrosoft.ch #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2028683/
 127.0.0.1 pcsofthub.cfd #payload_delivery, win.remus, Remus https://threatfox.abuse.ch/ioc/2028622/
 127.0.0.1 s7lgx4no.rochi.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028670/
-127.0.0.1 apaljitu.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2028606/
 127.0.0.1 337u6zp1.retica.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2028600/
 127.0.0.1 lapoire10.hopto.org #botnet_cc https://threatfox.abuse.ch/ioc/2028584/
 127.0.0.1 mavrk.tattoo #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2028526/
@@ -6735,7 +6494,6 @@
 127.0.0.1 ligne.tattoo #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2028525/
 127.0.0.1 telnets.top #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2028506/
 127.0.0.1 f.nkking.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2028505/
-127.0.0.1 geng7.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2028500/
 127.0.0.1 proklyod1211.com #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2028495/
 127.0.0.1 teste.ghostnfc.site #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2028228/
 127.0.0.1 ghostnfc.site #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2028230/
@@ -7707,6 +7465,8 @@
 127.0.0.1 instrumentoukulele.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015711/
 127.0.0.1 instrumentovioloncelo.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015712/
 127.0.0.1 instrumentoxilofone.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015713/
+127.0.0.1 instrumentocastanhola.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015681/
+127.0.0.1 instrumentocavaquinho.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015682/
 127.0.0.1 instrumentoclarinete.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015683/
 127.0.0.1 instrumentocongas.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015684/
 127.0.0.1 instrumentocorneta.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015685/
@@ -7724,8 +7484,6 @@
 127.0.0.1 instrumentometalofone.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015697/
 127.0.0.1 instrumentooboe.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015698/
 127.0.0.1 instrumentoorgao.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015699/
-127.0.0.1 instrumentocastanhola.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015681/
-127.0.0.1 instrumentocavaquinho.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015682/
 127.0.0.1 instrumentocello.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015667/
 127.0.0.1 instrumentoguitarra.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015668/
 127.0.0.1 instrumentoviolino.cfd #botnet_cc, win.astaroth, Guildma, Astaroth https://threatfox.abuse.ch/ioc/2015669/
@@ -8351,7 +8109,6 @@
 127.0.0.1 ci.fidexconseil.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2009331/
 127.0.0.1 developer.metamask.io #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2009290/
 127.0.0.1 oq9ed7lg.exploreargentina.tours #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2009125/
-127.0.0.1 akinslifecare.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2009096/
 127.0.0.1 u40jfumq.bossbeypoint.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2009069/
 127.0.0.1 aq04chzm.bossbeyline.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2009067/
 127.0.0.1 ajkerkagojbd.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2008858/
@@ -8489,7 +8246,6 @@
 127.0.0.1 stellalellouche-psychotherapie.fr #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2005675/
 127.0.0.1 ikikk2j7.sleavepiker.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2005664/
 127.0.0.1 j1uz3zee.bonolo.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2005641/
-127.0.0.1 robsoncidadao.com.br #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2005564/
 127.0.0.1 aylentufuturobienesraices.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2005375/
 127.0.0.1 boogienaipe.com.br #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2005394/
 127.0.0.1 qqe7snob.bossbeybrk.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2005308/
@@ -13496,7 +13252,6 @@
 127.0.0.1 innconcert.ca #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930305/
 127.0.0.1 ilovelibya.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930291/
 127.0.0.1 haltonmalayalees.org #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930242/
-127.0.0.1 grupodecoraegido.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930229/
 127.0.0.1 gentledentalassistantschoolinplanotx.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930199/
 127.0.0.1 driverhome.cz #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930087/
 127.0.0.1 arazpansiyon.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1929889/
@@ -14100,7 +13855,6 @@
 127.0.0.1 5qflb4vy.usa--lipogummy.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1926660/
 127.0.0.1 sgn.v-panel.asia #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1926515/
 127.0.0.1 moneyhub-walletdrive.click #botnet_cc, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1926553/
-127.0.0.1 verbontours.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1926611/
 127.0.0.1 grove-kaee-j4jgh.lol #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1926557/
 127.0.0.1 wishcourt.cfd #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1926516/
 127.0.0.1 mail.techstac.cc #botnet_cc, win.animate_clipper, AnimateClipper https://threatfox.abuse.ch/ioc/1926511/
@@ -14445,7 +14199,6 @@
 127.0.0.1 wisma138cyno.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1923154/
 127.0.0.1 ygr3wbty.prosta--fense.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1923143/
 127.0.0.1 thecareerpath.net #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1923136/
-127.0.0.1 raymondemi.ca #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1923129/
 127.0.0.1 cavendish.co #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1923111/
 127.0.0.1 086bn6e3.prostafene.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1922841/
 127.0.0.1 www.clinicwiseai.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1922819/
@@ -14649,7 +14402,6 @@
 127.0.0.1 kanbeck.de #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918101/
 127.0.0.1 privatehub.icu #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1918067/
 127.0.0.1 madiskartemoms.ph #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918039/
-127.0.0.1 aaomm.org.ar #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1918003/
 127.0.0.1 velvetcairn.com #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1917988/
 127.0.0.1 wylko26m.bosseskisehir.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1917974/
 127.0.0.1 4j08c44n.omars.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1917973/
@@ -15066,7 +14818,6 @@
 127.0.0.1 7zs7j32p.enus-zensulin.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911792/
 127.0.0.1 7ws36ony.us-thetrumptoken.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911791/
 127.0.0.1 n508kaap.xenburn.us #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911787/
-127.0.0.1 jorgeycristy.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1911583/
 127.0.0.1 88vjwi0w.web-zensulin.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911446/
 127.0.0.1 jkq2rz5r.enus-theeloncode.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911445/
 127.0.0.1 8gtfcl8o.eng-us-zensulin.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1911422/
@@ -15363,7 +15114,6 @@
 127.0.0.1 online-casinos-nation.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1904421/
 127.0.0.1 noqalam.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1904404/
 127.0.0.1 newstostory.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1904401/
-127.0.0.1 lapaieduluberon.fr #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1904281/
 127.0.0.1 9ycgpww9.composition-fleurs-et-plumes.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1904127/
 127.0.0.1 soduncdn.com #payload_delivery, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/1904006/
 127.0.0.1 composition-fleurs-et-plumes.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1904126/
@@ -15719,7 +15469,6 @@
 127.0.0.1 hot.sm188dvlv.mom #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1893748/
 127.0.0.1 gen.sm188dvlv.lat #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1893749/
 127.0.0.1 m5p.sm188dvlv.lol #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1893750/
-127.0.0.1 thinhlemedia.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1893734/
 127.0.0.1 slyv87qw.try-burnblend.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1893732/
 127.0.0.1 yrfely7l.shop-lipovive.us #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1893704/
 127.0.0.1 gold.albaikmenuonline.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1893678/
@@ -16407,7 +16156,6 @@
 127.0.0.1 hk5kmml4.fleshburn.us #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1888823/
 127.0.0.1 fleshburn.us #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1888821/
 127.0.0.1 flashbrn.us #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1888820/
-127.0.0.1 tresorbelge.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1888730/
 127.0.0.1 faceit-account.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1888585/
 127.0.0.1 google-meet-call.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1888586/
 127.0.0.1 kook.bar #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1888587/
@@ -20195,13 +19943,11 @@
 127.0.0.1 perennial.lifestyle #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865879/
 127.0.0.1 miwukvillageinn.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865801/
 127.0.0.1 tobioloyede.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865746/
-127.0.0.1 sandra.eichner.eu #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865605/
 127.0.0.1 riverdogsblues.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865585/
 127.0.0.1 redhol.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865562/
 127.0.0.1 reformasycubiertas.es #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865566/
 127.0.0.1 whitedoorstudio.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865464/
 127.0.0.1 velkomiloev.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865443/
-127.0.0.1 www.hopelessly-hopeful.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865347/
 127.0.0.1 sepolia.gateway.tenderly.co #botnet_cc https://threatfox.abuse.ch/ioc/1865131/
 127.0.0.1 donovanna.com #payload_delivery https://threatfox.abuse.ch/ioc/1865132/
 127.0.0.1 www.yvmovepaddle.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1865262/
@@ -21091,10 +20837,7 @@
 127.0.0.1 comb.betyek.store #payload_delivery https://threatfox.abuse.ch/ioc/1859651/
 127.0.0.1 babydiapersinturkey.com #payload_delivery https://threatfox.abuse.ch/ioc/1859650/
 127.0.0.1 tue-partner-03.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1859649/
-127.0.0.1 sapin.cz #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1859440/
 127.0.0.1 nutrishmish.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1859363/
-127.0.0.1 lescookiesdepapa.fr #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1859301/
-127.0.0.1 gon3d.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1859208/
 127.0.0.1 cenetra.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1859085/
 127.0.0.1 ayiofr.pegas-us.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1858983/
 127.0.0.1 pegas-us.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1858982/
@@ -25114,7 +24857,6 @@
 127.0.0.1 bxodsojs.btyek.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1847631/
 127.0.0.1 qowmn9c8.iranvibes.ir #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1847629/
 127.0.0.1 jgtl.novin-gps.ir #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1847626/
-127.0.0.1 kirschwellness.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1847370/
 127.0.0.1 bizsyncgenius.at #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1847192/
 127.0.0.1 iqtpiyvx.rabonabet.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1847145/
 127.0.0.1 ooycseqc.rabonabet.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1847144/
@@ -28904,107 +28646,26 @@
 127.0.0.1 60hx33ds.minescasino.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824174/
 127.0.0.1 ajm1kklw.minescasino.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824173/
 127.0.0.1 minescasino.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824172/
-127.0.0.1 geovin.bet404farsi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824170/
-127.0.0.1 kvzkqjf.ninjafruitcubes.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824169/
-127.0.0.1 nbabet.promo #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824166/
-127.0.0.1 nbabet.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824165/
 127.0.0.1 mhjzma3p.betebetwin.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824163/
-127.0.0.1 knstbms.nardtakhte.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824162/
-127.0.0.1 nardtakhte.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824161/
 127.0.0.1 4h79jvxe.metrobahiscark.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824160/
-127.0.0.1 5iet65p3.metrobahiscark.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824159/
-127.0.0.1 lvgnygm.nannafreving.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824158/
-127.0.0.1 ylccwf.jamjahani.games #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824154/
-127.0.0.1 enkkxbi.n1betiran.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824152/
-127.0.0.1 ybyvozc.jamjahani.vip #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824147/
-127.0.0.1 dbnnsjv.mangobetfarsi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824145/
-127.0.0.1 md7buqog.melbetturkiye.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824144/
-127.0.0.1 melbetturkiye.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824143/
-127.0.0.1 npawoli.jamjahani.world #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824142/
 127.0.0.1 hetljl.jamjahani.football #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824141/
-127.0.0.1 rvlpcvr.jogodobicho.games #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824140/
-127.0.0.1 viopkdh.kbshavanese.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824139/
-127.0.0.1 xhqkuit.kvbel.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824122/
 127.0.0.1 7tzr8pjb.mattheneus-healthcare.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824121/
-127.0.0.1 s4d36a8i.mattheneus-healthcare.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824120/
 127.0.0.1 s3unirpm.bet90land.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824119/
 127.0.0.1 rxxgnn.jamjahani.cash #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824118/
-127.0.0.1 yghqghh.lolsurpriseball.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824112/
 127.0.0.1 1314180598-d1gxufiq1h.ap-guangzhou.tencentscf.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1824111/
-127.0.0.1 zqgqzuo.mangobetfarsi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824110/
-127.0.0.1 eycgzaa.jamjahani.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824107/
 127.0.0.1 is34r2fh.marc90bet.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824106/
-127.0.0.1 z0pub8f7.marc90bet.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824105/
-127.0.0.1 fgeszrs.dahdahtoys.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824104/
-127.0.0.1 xvbfkf.jamjahani.app #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824101/
-127.0.0.1 tvonayz.jamjahani.vip #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824100/
-127.0.0.1 arihanp.jamjahani.website #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824077/
-127.0.0.1 bodegaycocina.com.co #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1824076/
 127.0.0.1 923nr8dp.chloroquineser.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824072/
-127.0.0.1 w0vflian.chloroquineser.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824071/
-127.0.0.1 urdjsnn.jamjahani.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824069/
-127.0.0.1 rmbvag.jamjahani2026shartbandi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824063/
-127.0.0.1 caxvhiw.jamjahani.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824061/
-127.0.0.1 dkrbvhs.jamjahani.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824060/
 127.0.0.1 po9isauo.bet90boro.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824059/
-127.0.0.1 uwxrhkk.mangobetfarsi.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824055/
 127.0.0.1 v47m17r8.cerocarey.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824051/
-127.0.0.1 4wuw3u19.cerocarey.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824050/
-127.0.0.1 nzfcrki.lolsurpriseball.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824049/
 127.0.0.1 dlklyo.jamjahani2026.football #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824044/
-127.0.0.1 vivanuncios.com.co #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1824043/
-127.0.0.1 errcxxn.libertabet.tv #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824042/
-127.0.0.1 libertabet.tv #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824041/
-127.0.0.1 taartendoordetijd.nl #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1824040/
-127.0.0.1 mgyhtpm.libertabetgiris.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824039/
-127.0.0.1 proyectoeleuteria.com.co #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1824037/
-127.0.0.1 wcrvlfe.kvbel.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824028/
 127.0.0.1 34bbeito.canlibahis1xbet.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824027/
-127.0.0.1 wvquvzx.kenzobet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824025/
-127.0.0.1 lfwboc.jamejahani.win #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824019/
-127.0.0.1 bdyqsrv.kbshavanese.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824018/
-127.0.0.1 health.hazelkit.one #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1824015/
-127.0.0.1 proxy.willowfleet.click #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1824016/
-127.0.0.1 voltrix.tv #payload_delivery https://threatfox.abuse.ch/ioc/1824000/
-127.0.0.1 jjotnoj.jojobetuyelik.info #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824007/
-127.0.0.1 jojobetuyelik.info #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1824005/
 127.0.0.1 zvxeaqm.jogodobicho.games #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823999/
 127.0.0.1 6ju7fjjz.bordoo.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823998/
-127.0.0.1 jdjgvaia.bordoo.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823997/
-127.0.0.1 i8lvkq19.bordino.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823996/
 127.0.0.1 4lm4v3bu.bet404.games #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823979/
-127.0.0.1 jrpzgr.jamejahani.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823973/
 127.0.0.1 vvxcqgv.jamjahani.world #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823972/
-127.0.0.1 xzz.proxygrid.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/1823970/
-127.0.0.1 ubzfosw.jamjahani.win #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823968/
-127.0.0.1 jamjahani.win #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823967/
-127.0.0.1 ofwbhuk.jamjahani.website #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823963/
 127.0.0.1 zxuq0oha.bord90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823961/
-127.0.0.1 6jcq2nrd.bord90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823960/
-127.0.0.1 bushesbone.xyz #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/1823959/
-127.0.0.1 khndao.x50wheel.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823951/
-127.0.0.1 posdteu.shop #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1823950/
-127.0.0.1 mathlah.com #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1823949/
-127.0.0.1 piciidq.jamjahani.vip #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823948/
 127.0.0.1 gauravitechnologies.com #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1823946/
 127.0.0.1 onesevenapps.com #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1823947/
-127.0.0.1 onefunnydog.com #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823945/
-127.0.0.1 lowfoodanddrink.com #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823944/
-127.0.0.1 u9ppj9u3hfphtv7.top #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823941/
-127.0.0.1 vednb0n9eo7pn6z.top #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823942/
-127.0.0.1 vj2k4sffbxpxhhr.top #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823943/
-127.0.0.1 gm0vmvr1kt1i1n8.top #botnet_cc, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/1823940/
-127.0.0.1 pmpo.cloudvector.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/1823939/
-127.0.0.1 gsk.scriptlattice.cc #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/1823938/
-127.0.0.1 webfloweu.com #botnet_cc, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/1823934/
-127.0.0.1 webupdateflow.com #botnet_cc, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/1823935/
-127.0.0.1 mipcepl.jamjahani.site #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823925/
-127.0.0.1 linkedmba.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823665/
-127.0.0.1 allenjarmon.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823666/
-127.0.0.1 writersfm.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823667/
-127.0.0.1 crewlworkinew.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823668/
-127.0.0.1 linkedwiz.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823670/
-127.0.0.1 amazon-cz.com #payload_delivery, win.castleloader, CASTLELOADER https://threatfox.abuse.ch/ioc/1823671/
 127.0.0.1 groupewadesecurity.com #botnet_cc, win.rhadamanthys, Rhadamanthys https://threatfox.abuse.ch/ioc/1823827/
 127.0.0.1 saludmasculina-mx.buzz #botnet_cc, win.rhadamanthys, Rhadamanthys https://threatfox.abuse.ch/ioc/1823828/
 127.0.0.1 sihat-alrajul-ar.buzz #botnet_cc, win.rhadamanthys, Rhadamanthys https://threatfox.abuse.ch/ioc/1823829/
@@ -29026,29 +28687,11 @@
 127.0.0.1 refundrescue.info #botnet_cc, win.rhadamanthys, Rhadamanthys https://threatfox.abuse.ch/ioc/1823844/
 127.0.0.1 koloosdas.life #botnet_cc, win.rhadamanthys, Rhadamanthys https://threatfox.abuse.ch/ioc/1823846/
 127.0.0.1 temp.logicfrontier.cc #botnet_cc https://threatfox.abuse.ch/ioc/1822880/
-127.0.0.1 mdprzinwo.xyz #botnet_cc, win.snappy_client, SilabRAT, SnappyClient https://threatfox.abuse.ch/ioc/1823858/
-127.0.0.1 gvrrgvn.jamjahani.promo #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823856/
-127.0.0.1 jamjahani.promo #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823855/
 127.0.0.1 pas.sm188star.top #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1823854/
 127.0.0.1 kaxofkea.bizbetslot.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823852/
-127.0.0.1 33aesmo5.bizbetslot.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823851/
-127.0.0.1 zwbnyop.jamjahani.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823850/
-127.0.0.1 eizgbh.xenicalby6.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823847/
-127.0.0.1 rmjjmzw.jamjahani.online #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823738/
 127.0.0.1 zbc7yta5.taktiik.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823736/
-127.0.0.1 mltwwtn.jamjahani.one #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823729/
-127.0.0.1 jamjahani.one #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823728/
 127.0.0.1 e6ce6uwg.bingobet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823727/
-127.0.0.1 q1wm6mf5.bingobet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823726/
-127.0.0.1 kyxuncq.jamjahani.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823725/
-127.0.0.1 gukxgn.yasbet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823720/
-127.0.0.1 drlycjl.jamjahani.mobi #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823719/
-127.0.0.1 pjnmfyn.yekbetiran.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823718/
-127.0.0.1 qffjprx.yektbet.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823716/
-127.0.0.1 fljmkds.venusbet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823709/
 127.0.0.1 1822jtv8.betwoonuyelik.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823706/
-127.0.0.1 hwujtlx.dahdahtoys.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823705/
-127.0.0.1 p6p6cxqw.betwoonuyelik.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823704/
 127.0.0.1 wp0ljlux.betwana.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823684/
 127.0.0.1 6go1tq9f.takbet90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823682/
 127.0.0.1 mjdkxzn7.betvolleyball.net #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1823664/
@@ -29066,12 +28709,10 @@
 127.0.0.1 gh6fn4zq.i90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822792/
 127.0.0.1 ukmcha.yasbet90.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822777/
 127.0.0.1 edfwndp0.chloroquineser.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822761/
-127.0.0.1 b25s30n3.chloroquineser.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822760/
 127.0.0.1 kgebll.xenicalby6.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822749/
 127.0.0.1 hackattackkaboom.botlesscucks.st #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822738/
 127.0.0.1 kazwbt9n.2026.futbol #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822728/
 127.0.0.1 xcpvjq6r.cerocarey.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822721/
-127.0.0.1 wyveypsx.cerocarey.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822720/
 127.0.0.1 xeanui.x50wheel.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822711/
 127.0.0.1 jaamdesign.com #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822704/
 127.0.0.1 stoplooking1.botlesscucks.st #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822705/
@@ -29084,30 +28725,20 @@
 127.0.0.1 happytugsmassage.com #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822543/
 127.0.0.1 n058152033245.netvigator.com #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822544/
 127.0.0.1 stoplooking.botlesscucks.st #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/1822545/
-127.0.0.1 gstatic-node.io #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822546/
-127.0.0.1 colomndead.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822547/
-127.0.0.1 cloudsaled.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822548/
-127.0.0.1 polandgames.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822549/
-127.0.0.1 costexcise.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822550/
-127.0.0.1 droppicches.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1822551/
 127.0.0.1 dev.useimage.sbs #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1822674/
 127.0.0.1 f0rfdtvf.canlibahis1xbet.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822673/
-127.0.0.1 canlibahis1xbet.click #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822672/
 127.0.0.1 4q4880m7.bwin90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822650/
 127.0.0.1 3p1x6btm.1xbet90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822647/
 127.0.0.1 gqjz709j.bordoo.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822620/
-127.0.0.1 b2eqaaqn.bordoo.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822619/
 127.0.0.1 updates.fisgloval.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1822599/
 127.0.0.1 jzl98lpw.betbuilder.promo #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822596/
 127.0.0.1 ne6nzi7r.1shart.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822577/
 127.0.0.1 7aaxg4kb.betbatis.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822569/
-127.0.0.1 bfdibp.dahdahtoys.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822532/
 127.0.0.1 5ay2qa01.electriccrash.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822524/
 127.0.0.1 6vk8lpd5.betball90.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822518/
 127.0.0.1 ex7gv4y7.bet90land.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822493/
 127.0.0.1 mlcos.baidudns.org #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1822449/
 127.0.0.1 api1.haedalcompany.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1822448/
-127.0.0.1 1314180598-04zr21qelt.ap-guangzhou.tencentscf.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1822447/
 127.0.0.1 bofcv8ir.bet90boro.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822443/
 127.0.0.1 3i8e3aty.ef90bet.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822406/
 127.0.0.1 fq5lyk18.bet404.games #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1822379/
@@ -29141,7 +28772,6 @@
 127.0.0.1 4ly606b9.aftabsport.ir #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1821991/
 127.0.0.1 bqm57dpz.betgit.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1821987/
 127.0.0.1 betgit.casino #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1821986/
-127.0.0.1 cabaretcorporation.com #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1821845/
 127.0.0.1 2os894vl.betfire90.bet #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1821939/
 127.0.0.1 hardsmi.cyou #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1821912/
 127.0.0.1 j88pro.club #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1821901/
@@ -29328,7 +28958,6 @@
 127.0.0.1 0i2th72t.system-horizon.digital #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1819066/
 127.0.0.1 gplca9pf.script-bridge.digital #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1819039/
 127.0.0.1 lenders.digital #payload_delivery https://threatfox.abuse.ch/ioc/1819032/
-127.0.0.1 demale.shop #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1819030/
 127.0.0.1 nshtjscdn.beer #payload_delivery https://threatfox.abuse.ch/ioc/1819023/
 127.0.0.1 lnfcdnclad.beer #payload_delivery https://threatfox.abuse.ch/ioc/1819022/
 127.0.0.1 nvbfcdnclaud.beer #payload_delivery https://threatfox.abuse.ch/ioc/1819021/
@@ -29363,7 +28992,6 @@
 127.0.0.1 bcfaxrtc.logic-compass.digital #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1818735/
 127.0.0.1 pinescope11.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1818705/
 127.0.0.1 m.acrobat.lat #botnet_cc https://threatfox.abuse.ch/ioc/1818558/
-127.0.0.1 neuralpulsecore5.sbs #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/1818522/
 127.0.0.1 clainasns.beer #payload_delivery https://threatfox.abuse.ch/ioc/1818463/
 127.0.0.1 7louefau.microservice-compass.digital #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1818460/
 127.0.0.1 uubbkkxd.network-vector.digital #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1818401/
@@ -31955,16 +31583,6 @@
 127.0.0.1 winupdate.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1749007/
 127.0.0.1 cdn-clodflare-fotns.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1749010/
 127.0.0.1 bssapi.click #payload_delivery https://threatfox.abuse.ch/ioc/1749017/
-127.0.0.1 lockbit7z57mkicfkuq44j6yrpu5finwvjllczkkp2uvdedsdonjztyd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749089/
-127.0.0.1 lockbit7z6f3gu6rjvrysn5gjbsqj3hk3bvsg64ns6pjldqr2xhvhsyd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749095/
-127.0.0.1 lockbit7z6qinyhhmibvycu5kwmcvgrbpvtztkvvmdce5zwtucaeyrqd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749096/
-127.0.0.1 lockbit7z2mmiz3ryxafn5kapbvbbiywsxwovasfkgf5dqqp5kxlajad.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749076/
-127.0.0.1 lockbit7z2og4jlsmdy7dzty3g42eu3gh2sx2b6ywtvhrjtss7li4fyd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749077/
-127.0.0.1 lockbit7z37ntefjdbjextn6tmdkry4j546ejnru5cejeguitiopvhad.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749080/
-127.0.0.1 lockbit7z3ddvg5vuez2vznt73ljqgwx5tnuqaa2ye7lns742yiv2zyd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749082/
-127.0.0.1 lockbit7z3hv7ev5knxbrhsvv2mmu2rddwqizdz4vwfvxt5izrq6zqqd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749083/
-127.0.0.1 lockbit7z3ujnkhxwahhjduh5me2updvzxewhhc5qvk2snxezoi5drad.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749084/
-127.0.0.1 lockbit7z4bsm63m3dagp5xglyacr4z4bwytkvkkwtn6enmuo5fi5iyd.onion #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/1749085/
 127.0.0.1 sdn-cloudflare-js-botstrup.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1748998/
 127.0.0.1 bootstrap-css-framework.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1748996/
 127.0.0.1 img-cdn-cloud.cfd #payload_delivery https://threatfox.abuse.ch/ioc/1748970/
@@ -32230,7 +31848,6 @@
 127.0.0.1 setlist-blog.com #payload_delivery https://threatfox.abuse.ch/ioc/1646115/
 127.0.0.1 25niconail.com #payload_delivery https://threatfox.abuse.ch/ioc/1645740/
 127.0.0.1 outattheinn.com #payload_delivery https://threatfox.abuse.ch/ioc/1643036/
-127.0.0.1 adeyqa.net #botnet_cc, win.amadey, Amadey https://threatfox.abuse.ch/ioc/1639448/
 127.0.0.1 rx.fabiankorte.net #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1639246/
 127.0.0.1 boymoder.ddns.net #botnet_cc, elf.ngioweb, Ngioweb https://threatfox.abuse.ch/ioc/1639201/
 127.0.0.1 startmenuexperiencehosting.ydns.eu #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1637240/
@@ -32246,7 +31863,6 @@
 127.0.0.1 evil.ritademo.io.vn #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1625564/
 127.0.0.1 www.salesf0rce.club #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1618876/
 127.0.0.1 ns1.gygiuh.online #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1616728/
-127.0.0.1 windowsedgeupdater.com #botnet_cc, win.amadey, Amadey https://threatfox.abuse.ch/ioc/1611540/
 127.0.0.1 kesmn.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1611533/
 127.0.0.1 evodigital.com.au #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1609927/
 127.0.0.1 Charge0x.at #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1609894/
@@ -32300,7 +31916,6 @@
 127.0.0.1 erilhvs.digital #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1541745/
 127.0.0.1 gou.xiaogoubi.top #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1541500/
 127.0.0.1 ns1.admlistdel.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1541446/
-127.0.0.1 blindbut.icu #botnet_cc, win.amadey, Amadey https://threatfox.abuse.ch/ioc/1541358/
 127.0.0.1 skunkxd.live #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1538733/
 127.0.0.1 slovenecow.live #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1538734/
 127.0.0.1 kimbeech.cfd #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/1537842/
@@ -32384,8 +31999,6 @@
 127.0.0.1 iamblessed.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1355756/
 127.0.0.1 servicioremotoempresas.info #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1346058/
 127.0.0.1 uniedpureevenywjk.shop #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1342832/
-127.0.0.1 gapi-node.io #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1342672/
-127.0.0.1 exitlife.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1336210/
 127.0.0.1 conected.gotdns.ch #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1335233/
 127.0.0.1 dave17.bumbleshrimp.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1335226/
 127.0.0.1 pradera.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1335214/
@@ -32476,7 +32089,6 @@
 127.0.0.1 tech-guard.vguard.tech #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1204685/
 127.0.0.1 manager.moonlighter.space #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1204684/
 127.0.0.1 conditions-monthly.at.ply.gg #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/1204041/
-127.0.0.1 shohetrc.com #botnet_cc, win.amadey, Amadey https://threatfox.abuse.ch/ioc/1203913/
 127.0.0.1 ns.manager.moonlighter.space #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1202628/
 127.0.0.1 www.theokanegroup.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1202346/
 127.0.0.1 goocoinorg.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1201432/
@@ -32498,17 +32110,6 @@
 127.0.0.1 wwwwwwwwww.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1166853/
 127.0.0.1 igo0gle.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1165497/
 127.0.0.1 silentlegion.duckdns.org #botnet_cc, jar.supremebot, BlazeBot, SupremeBot https://threatfox.abuse.ch/ioc/1163408/
-127.0.0.1 quotamoney.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162850/
-127.0.0.1 fisholl.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162852/
-127.0.0.1 programmbox.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162853/
-127.0.0.1 woodcat.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162855/
-127.0.0.1 doorblu.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162862/
-127.0.0.1 buyerbrand.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162849/
-127.0.0.1 coolworks.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162829/
-127.0.0.1 gitarlessonfinger.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162831/
-127.0.0.1 coursenote.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162837/
-127.0.0.1 balancelag.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162839/
-127.0.0.1 singlesfree.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162841/
 127.0.0.1 tritonbody.fun #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1162788/
 127.0.0.1 nod.con-ip.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1161752/
 127.0.0.1 localhost247.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1161624/
@@ -32604,7 +32205,6 @@
 127.0.0.1 check.judicical.ml #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1134127/
 127.0.0.1 soatfebrero.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1134016/
 127.0.0.1 usadevgroup.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1133505/
-127.0.0.1 gservice-node.io #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1131883/
 127.0.0.1 heastings.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1128165/
 127.0.0.1 unitechdb.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1127715/
 127.0.0.1 cornptia.org #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1127713/
@@ -32627,7 +32227,6 @@
 127.0.0.1 sheersdesigns.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1116637/
 127.0.0.1 artmicrodesign.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1116636/
 127.0.0.1 situotech.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1112839/
-127.0.0.1 feralhendown.xyz #botnet_cc, win.amadey, Amadey https://threatfox.abuse.ch/ioc/1108307/
 127.0.0.1 maboloud.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1106335/
 127.0.0.1 matong.buzz #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1106336/
 127.0.0.1 sveexec.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1106337/
@@ -33057,7 +32656,6 @@
 127.0.0.1 gdyhjjdhbvxgsfe.gotdns.ch #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/872299/
 127.0.0.1 softsupdate.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/871733/
 127.0.0.1 anushl.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/871734/
-127.0.0.1 tinneatonenessnabobical.com #botnet_cc, win.lockbit, ABCD Ransomware, LockBit https://threatfox.abuse.ch/ioc/870515/
 127.0.0.1 anbush.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/858399/
 127.0.0.1 get-topservice.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/858402/
 127.0.0.1 msoftupdate.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/858403/
@@ -33187,4 +32785,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 33188
+# Number of entries: 32786
