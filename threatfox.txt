@@ -1,4 +1,21 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 www.hrisio.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080793/
+127.0.0.1 node-status.shop #botnet_cc https://threatfox.abuse.ch/ioc/2080724/
+127.0.0.1 telemetry-node.me #botnet_cc https://threatfox.abuse.ch/ioc/2080725/
+127.0.0.1 ping-test.buzz #botnet_cc https://threatfox.abuse.ch/ioc/2080726/
+127.0.0.1 cloudstat-apisk.shop #botnet_cc https://threatfox.abuse.ch/ioc/2080727/
+127.0.0.1 edge-uptime.shop #botnet_cc https://threatfox.abuse.ch/ioc/2080728/
+127.0.0.1 www.hairandhaircosmetics.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080730/
+127.0.0.1 www.haghverdi.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080729/
+127.0.0.1 um.bayangbola.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2080723/
+127.0.0.1 dozhpad.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2080717/
+127.0.0.1 7dmigioj.financieringvinden.nl #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2080716/
+127.0.0.1 www.gelo.co.za #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080714/
+127.0.0.1 www.ebkdentalcare.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080713/
+127.0.0.1 apexlinkzq.top #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2080709/
+127.0.0.1 deeproutezx.top #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2080710/
+127.0.0.1 fusionnodexv.top #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2080711/
+127.0.0.1 turbogateqw.top #botnet_cc, win.acr_stealer, ACR Stealer https://threatfox.abuse.ch/ioc/2080712/
 127.0.0.1 www.agmail2.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2080708/
 127.0.0.1 www.elixirfoundry.xyz #payload_delivery, js.otter_cookie, OtterCookie https://threatfox.abuse.ch/ioc/2080511/
 127.0.0.1 ide-hooker-v1-eight.vercel.app #payload_delivery, js.otter_cookie, OtterCookie https://threatfox.abuse.ch/ioc/2080512/
@@ -3908,6 +3925,7 @@
 127.0.0.1 e.hoki5.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2052794/
 127.0.0.1 n6.ayowd49.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2052793/
 127.0.0.1 po.asgar88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2052792/
+127.0.0.1 visitmyindiatours.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2052749/
 127.0.0.1 luxuryshopniamey.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2052535/
 127.0.0.1 vn.ayowd49.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2052419/
 127.0.0.1 papheco.shop #payload_delivery, js.kongtuke, TAG-124, js.LandUpdate808 https://threatfox.abuse.ch/ioc/2052399/
@@ -33354,4 +33372,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 33355
+# Number of entries: 33373
