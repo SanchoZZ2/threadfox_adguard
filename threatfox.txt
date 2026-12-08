@@ -1,4 +1,13 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 snwzhb2a.depereselect.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2081762/
+127.0.0.1 kretenews.gr #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081761/
+127.0.0.1 keowell.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081756/
+127.0.0.1 lizcjordan.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081754/
+127.0.0.1 rf.barus777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2081752/
+127.0.0.1 d.bbmw777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2081753/
+127.0.0.1 lindasartanddesign.xyz #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081733/
+127.0.0.1 licguwahaticareer.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081731/
+127.0.0.1 leschantiersinsolites.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081730/
 127.0.0.1 leighpaynecreative.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081729/
 127.0.0.1 legales-gluecksspiel.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081725/
 127.0.0.1 leden.popmaken.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2081724/
@@ -31637,6 +31646,7 @@
 127.0.0.1 sdnssmdf-js.beer #payload_delivery https://threatfox.abuse.ch/ioc/1777362/
 127.0.0.1 bacloudserver.beer #payload_delivery https://threatfox.abuse.ch/ioc/1777209/
 127.0.0.1 delivery.infiniti-stealer.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1776961/
+127.0.0.1 links.digicc.one #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/1777049/
 127.0.0.1 js-server.beer #payload_delivery https://threatfox.abuse.ch/ioc/1776398/
 127.0.0.1 wpteamcdn.beer #payload_delivery https://threatfox.abuse.ch/ioc/1776395/
 127.0.0.1 cdnjsdelivr.beer #payload_delivery https://threatfox.abuse.ch/ioc/1775397/
@@ -33025,4 +33035,4 @@
 127.0.0.1 lukkeze.club #botnet_cc, win.fickerstealer, Ficker Stealer https://threatfox.abuse.ch/ioc/4514/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 33026
+# Number of entries: 33036
