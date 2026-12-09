@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 magisteriumsummary.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2084852/
+127.0.0.1 medicatedguide.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2084810/
+127.0.0.1 a.bego777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2084726/
+127.0.0.1 bego777.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2084727/
 127.0.0.1 missionhorsebrunch.rubyconsulting.ca #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2084691/
 127.0.0.1 lychnology.eu #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2084686/
 127.0.0.1 maugel.syprus.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2084682/
@@ -32765,4 +32769,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 32766
+# Number of entries: 32770
