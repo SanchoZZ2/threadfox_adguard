@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 io.mc108.cc #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089663/
+127.0.0.1 pp.bengawanjp88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089664/
+127.0.0.1 bengawanjp88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089665/
 127.0.0.1 fu.mc108.cc #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089640/
 127.0.0.1 mc108.cc #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089641/
 127.0.0.1 u.bengawan87.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2089639/
@@ -7210,6 +7213,7 @@
 127.0.0.1 setuppdfsoft.com #botnet_cc https://threatfox.abuse.ch/ioc/2025943/
 127.0.0.1 webpdfinstallerstudio.com #botnet_cc https://threatfox.abuse.ch/ioc/2025944/
 127.0.0.1 launchwindowtech.com #botnet_cc https://threatfox.abuse.ch/ioc/2025914/
+127.0.0.1 appsetupstore.com #botnet_cc https://threatfox.abuse.ch/ioc/2025904/
 127.0.0.1 recipeappfeedback.com #botnet_cc https://threatfox.abuse.ch/ioc/2025905/
 127.0.0.1 entralstationpoi.org #payload_delivery https://threatfox.abuse.ch/ioc/2025906/
 127.0.0.1 prowebsmarts.org #payload_delivery https://threatfox.abuse.ch/ioc/2025907/
@@ -7219,18 +7223,17 @@
 127.0.0.1 prosmartservehub.org #payload_delivery https://threatfox.abuse.ch/ioc/2025911/
 127.0.0.1 sklabboxrapid.org #payload_delivery https://threatfox.abuse.ch/ioc/2025912/
 127.0.0.1 avepickupinstall.com #payload_delivery https://threatfox.abuse.ch/ioc/2025913/
-127.0.0.1 appsetupstore.com #botnet_cc https://threatfox.abuse.ch/ioc/2025904/
 127.0.0.1 smveo.com #payload_delivery https://threatfox.abuse.ch/ioc/2025894/
 127.0.0.1 admin.sm-veo.com #botnet_cc https://threatfox.abuse.ch/ioc/2025895/
 127.0.0.1 agent.sm-veo.com #botnet_cc https://threatfox.abuse.ch/ioc/2025896/
 127.0.0.1 updatedrun.com #botnet_cc https://threatfox.abuse.ch/ioc/2025878/
+127.0.0.1 uralbioc.com #botnet_cc https://threatfox.abuse.ch/ioc/2025864/
 127.0.0.1 gomeetpdfly.com #payload_delivery https://threatfox.abuse.ch/ioc/2025858/
 127.0.0.1 gotoziply.com #payload_delivery https://threatfox.abuse.ch/ioc/2025859/
 127.0.0.1 getastrasnovei.com #payload_delivery https://threatfox.abuse.ch/ioc/2025860/
 127.0.0.1 visitrapidoc.com #payload_delivery https://threatfox.abuse.ch/ioc/2025861/
 127.0.0.1 siportao.com #botnet_cc https://threatfox.abuse.ch/ioc/2025862/
 127.0.0.1 sharapik.com #botnet_cc https://threatfox.abuse.ch/ioc/2025863/
-127.0.0.1 uralbioc.com #botnet_cc https://threatfox.abuse.ch/ioc/2025864/
 127.0.0.1 mynsissetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025844/
 127.0.0.1 nsissetupstudio.com #botnet_cc https://threatfox.abuse.ch/ioc/2025845/
 127.0.0.1 softwareinnosetup.com #botnet_cc https://threatfox.abuse.ch/ioc/2025846/
@@ -31743,6 +31746,8 @@
 127.0.0.1 cx3fbungd.localto.net #botnet_cc, win.xworm, XWorm https://threatfox.abuse.ch/ioc/1583275/
 127.0.0.1 ns2.microoosoft.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1580721/
 127.0.0.1 ns1.microoosoft.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1580720/
+127.0.0.1 mora1987.work.gd #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1579940/
+127.0.0.1 hone32.work.gd #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1579939/
 127.0.0.1 keys2023.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1578826/
 127.0.0.1 n1.google-analytcis.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1577775/
 127.0.0.1 n2.google-analytcis.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1577776/
@@ -31807,6 +31812,7 @@
 127.0.0.1 captcha-cf.com #payload_delivery https://threatfox.abuse.ch/ioc/1461877/
 127.0.0.1 letaryzipthone.ddns.net #botnet_cc, win.dcrat, DarkCrystal RAT, DCRat https://threatfox.abuse.ch/ioc/1458801/
 127.0.0.1 ehchq7m7rpvdr.cfc-execute.bj.baidubce.com #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1458716/
+127.0.0.1 windows-cam.casacam.net #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1457901/
 127.0.0.1 such-captain.gl.at.ply.gg #botnet_cc, win.njrat, Bladabindi, Lime-Worm https://threatfox.abuse.ch/ioc/1453798/
 127.0.0.1 setfupstore.icu #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1449009/
 127.0.0.1 www.dyshop.online #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1446559/
@@ -31857,6 +31863,7 @@
 127.0.0.1 debonairnukk.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1356668/
 127.0.0.1 diffuculttan.xyz #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1356669/
 127.0.0.1 iamblessed.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1355756/
+127.0.0.1 samaerx.ddnsfree.com #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1350264/
 127.0.0.1 superlane.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1348591/
 127.0.0.1 servicioremotoempresas.info #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1346058/
 127.0.0.1 uniedpureevenywjk.shop #botnet_cc, win.lumma, LummaC2 Stealer, Lumma Stealer https://threatfox.abuse.ch/ioc/1342832/
@@ -32000,6 +32007,7 @@
 127.0.0.1 serviciosnecesarios.con-ip.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1160176/
 127.0.0.1 twart.myfirewall.org #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1158716/
 127.0.0.1 newsestrenos1.duckdns.org #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1158706/
+127.0.0.1 help-microsoft.dnslive.net #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1158396/
 127.0.0.1 moneymaker.dynuddns.net #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/1158028/
 127.0.0.1 stopman.ooguy.com #botnet_cc, win.quasar_rat, CinaRAT, QuasarRAT https://threatfox.abuse.ch/ioc/1157137/
 127.0.0.1 wc-ltc.ddns.net #botnet_cc, win.quasar_rat, CinaRAT, QuasarRAT https://threatfox.abuse.ch/ioc/1157028/
@@ -32615,4 +32623,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 32616
+# Number of entries: 32624
