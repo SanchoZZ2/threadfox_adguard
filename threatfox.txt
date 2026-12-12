@@ -1,4 +1,20 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 aauuu88.com #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/2092533/
+127.0.0.1 ap.fa736.xyz #payload_delivery https://threatfox.abuse.ch/ioc/2092498/
+127.0.0.1 1.btccry.com #payload_delivery https://threatfox.abuse.ch/ioc/2092500/
+127.0.0.1 982240.com #payload_delivery https://threatfox.abuse.ch/ioc/2092501/
+127.0.0.1 982250.com #payload_delivery https://threatfox.abuse.ch/ioc/2092509/
+127.0.0.1 enjoymemes.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2092513/
+127.0.0.1 api-logistic.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2092522/
+127.0.0.1 surgex.cc #payload_delivery https://threatfox.abuse.ch/ioc/2092523/
+127.0.0.1 point.matericofhal.rest #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2092526/
+127.0.0.1 kuai7seo.com #payload_delivery https://threatfox.abuse.ch/ioc/2092527/
+127.0.0.1 gov.echallan.space #payload_delivery https://threatfox.abuse.ch/ioc/2092445/
+127.0.0.1 bba.a-way.fr #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2092512/
+127.0.0.1 www.bm99zq.net #botnet_cc, win.asyncrat, AsyncRAT https://threatfox.abuse.ch/ioc/2092499/
+127.0.0.1 sysmngr.pw #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2092497/
+127.0.0.1 qpx9mouj.lmsmission.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092496/
+127.0.0.1 lmsmission.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092495/
 127.0.0.1 934321.xyz #botnet_cc, win.coinminer, Coinminer https://threatfox.abuse.ch/ioc/2092459/
 127.0.0.1 873000.xyz #botnet_cc, win.coinminer, Coinminer https://threatfox.abuse.ch/ioc/2092460/
 127.0.0.1 699191.xyz #botnet_cc, win.coinminer, Coinminer https://threatfox.abuse.ch/ioc/2092461/
@@ -28931,6 +28947,7 @@
 127.0.0.1 nvoaagent.com #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1792115/
 127.0.0.1 vastbets.com #botnet_cc, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1792116/
 127.0.0.1 venom.summertunnel.shop #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1791688/
+127.0.0.1 oakenfjrod.ru #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/1790900/
 127.0.0.1 lts.cloudvaly.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1790859/
 127.0.0.1 dzodu.sparklingideas.space #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/1790171/
 127.0.0.1 morkaj.bet #botnet_cc, win.smokeloader, Dofoil, Sharik https://threatfox.abuse.ch/ioc/1786853/
@@ -30346,4 +30363,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30347
+# Number of entries: 30364
