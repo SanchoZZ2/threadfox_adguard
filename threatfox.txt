@@ -1,4 +1,9 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 www.roselinebailly.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2091951/
+127.0.0.1 f.mg788.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2091940/
+127.0.0.1 ze.belati188.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2091941/
+127.0.0.1 doris.oppa.page #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2091923/
+127.0.0.1 47.144.151.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2091922/
 127.0.0.1 myo.styk.tv #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2091903/
 127.0.0.1 miyniawx.littlegeeklost.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2091871/
 127.0.0.1 littlegeeklost.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2091868/
@@ -30259,4 +30264,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30260
+# Number of entries: 30265
