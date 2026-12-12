@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 capitoniroberto.it #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2092705/
+127.0.0.1 q.mg788.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2092702/
+127.0.0.1 un.belgia88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2092703/
+127.0.0.1 b1be6c8b.marshalassociates.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092695/
+127.0.0.1 f3468b7a.marshalassociates.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092696/
+127.0.0.1 ed9c8d36.hookupbuzz.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092697/
+127.0.0.1 bowenterapija.lv #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2092693/
 127.0.0.1 m5irvd7k.marshalassociates.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092666/
 127.0.0.1 mxs66eey.hookupbuzz.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2092664/
 127.0.0.1 blog.lauber-products.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2092663/
@@ -30378,4 +30385,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30379
+# Number of entries: 30386
