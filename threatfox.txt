@@ -1,4 +1,15 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 literalshowdownmevsfeds.tr #payload_delivery, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2094426/
+127.0.0.1 federalentity.literalshowdownmevsfeds.tr #payload_delivery, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2094427/
+127.0.0.1 bleakmidnight.com #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2094272/
+127.0.0.1 addwfdf.jkiuy.shop #botnet_cc, unknown_rat, Unknown RAT https://threatfox.abuse.ch/ioc/2094273/
+127.0.0.1 krungsriv1.com #payload_delivery https://threatfox.abuse.ch/ioc/2094332/
+127.0.0.1 push.shortad.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2094335/
+127.0.0.1 shortad.net #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2094336/
+127.0.0.1 sslport.net #botnet_cc https://threatfox.abuse.ch/ioc/2094337/
+127.0.0.1 it.sslport.net #botnet_cc https://threatfox.abuse.ch/ioc/2094338/
+127.0.0.1 hjjfcoplnciciepghmokhppgbnhcfghb.sslport.net #botnet_cc https://threatfox.abuse.ch/ioc/2094339/
+127.0.0.1 zf.benkel69.com #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2094389/
 127.0.0.1 vandijk-zonwering.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094401/
 127.0.0.1 v2.pyren-equus.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094398/
 127.0.0.1 ai.mi69.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2094397/
@@ -29807,4 +29818,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29808
+# Number of entries: 29819
