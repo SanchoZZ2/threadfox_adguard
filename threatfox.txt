@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 rockcountyjumpstart.org #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094155/
+127.0.0.1 reshetdev.nethost.co.il #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093882/
+127.0.0.1 243.66.97.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2093876/
+127.0.0.1 rentalsonguam.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093874/
 127.0.0.1 38448f94.hobimveben.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2093859/
 127.0.0.1 td-gw-01.f1push-eino.workers.dev #botnet_cc, win.coinminer, Coinminer https://threatfox.abuse.ch/ioc/2093844/
 127.0.0.1 c2-relay.f1push-eino.workers.dev #botnet_cc, win.coinminer, Coinminer https://threatfox.abuse.ch/ioc/2093845/
@@ -29747,4 +29751,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29748
+# Number of entries: 29752
