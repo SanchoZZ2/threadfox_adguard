@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 osteopaard.nl #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093667/
+127.0.0.1 moxmet.de #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093658/
+127.0.0.1 mezmun.com.az #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093654/
 127.0.0.1 kantipurlive.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093643/
 127.0.0.1 interlinkgloballogistics.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093586/
 127.0.0.1 irasok.bmintbalazs.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093582/
@@ -29721,4 +29724,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29722
+# Number of entries: 29725
