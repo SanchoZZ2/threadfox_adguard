@@ -1,4 +1,12 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 wb2jsaux.hookupbuzz.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2094307/
+127.0.0.1 leap-bronze.com #payload_delivery, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/2094301/
+127.0.0.1 ink-shelter.com #botnet_cc, osx.amos, Atomic macOS Stealer, AMOS https://threatfox.abuse.ch/ioc/2094304/
+127.0.0.1 thumperdiaries.exilesplace.dk #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094299/
+127.0.0.1 sslrdszcp02.cc #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2094297/
+127.0.0.1 sslyytocx22.cc #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2094298/
+127.0.0.1 thequest.travel #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094296/
+127.0.0.1 thecanyons.co.za #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094289/
 127.0.0.1 thebookhq.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094288/
 127.0.0.1 thebassfishinglife.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094271/
 127.0.0.1 testsite.metamorphysique.net #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2094254/
@@ -29783,4 +29791,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29784
+# Number of entries: 29792
