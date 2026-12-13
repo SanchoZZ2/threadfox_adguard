@@ -1,4 +1,6 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 st.belgia88.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2093480/
+127.0.0.1 hhds.care #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2093479/
 127.0.0.1 99b82df7.jpsfinancial.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2093450/
 127.0.0.1 104d53e6.jpsfinancial.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2093451/
 127.0.0.1 4mzqg1lt.jpsfinancial.co.uk #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2093436/
@@ -30408,4 +30410,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 30409
+# Number of entries: 30411
