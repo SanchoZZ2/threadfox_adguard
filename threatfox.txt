@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 mparivahan-nxtgen10.org #payload_delivery https://threatfox.abuse.ch/ioc/2096421/
+127.0.0.1 tn.beta180.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096429/
+127.0.0.1 l.msbet.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096426/
+127.0.0.1 bl.beng303.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096427/
+127.0.0.1 beng303.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096428/
+127.0.0.1 fgr.older-codes.beer #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2096423/
+127.0.0.1 browser.older-codes.beer #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/2096422/
 127.0.0.1 y1.beta180.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096396/
 127.0.0.1 berlian989.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096379/
 127.0.0.1 i.berlian989.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2096380/
@@ -26939,4 +26946,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 26940
+# Number of entries: 26947
