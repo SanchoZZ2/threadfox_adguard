@@ -1,4 +1,11 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 16e9d550.marknicholsoninc.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2098047/
+127.0.0.1 49eb57de.marknicholsoninc.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2098048/
+127.0.0.1 biomountain.in #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2098044/
+127.0.0.1 scomper.store #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2098043/
+127.0.0.1 o6.beton889.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2098042/
+127.0.0.1 y.ne4d.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2098040/
+127.0.0.1 it.beng303.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2098041/
 127.0.0.1 lza26r76.mnemosynepop.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2097986/
 127.0.0.1 mnemosynepop.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2097977/
 127.0.0.1 e1dry4eo.marknicholsoninc.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2097975/
@@ -26745,4 +26752,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 26746
+# Number of entries: 26753
