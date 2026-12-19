@@ -1,4 +1,7 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 www.bannerchemicals.be #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2109375/
+127.0.0.1 bamtrax.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2109376/
+127.0.0.1 bamboopath.sg #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2109377/
 127.0.0.1 zareennaqiyah.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2109366/
 127.0.0.1 www.bagage.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2109362/
 127.0.0.1 www.baithakkrafts.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2109363/
@@ -1193,7 +1196,7 @@
 127.0.0.1 dishubtemanggung.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2100165/
 127.0.0.1 lsuppnice.lol #botnet_cc, win.phantom_stealer, Phantom Stealer https://threatfox.abuse.ch/ioc/2099518/
 127.0.0.1 echallanwen.qpon #payload_delivery https://threatfox.abuse.ch/ioc/2099366/
-127.0.0.1 wearsilent.com #payload_delivery, unknown_stealer, Unknown Stealer https://threatfox.abuse.ch/ioc/2099696/
+127.0.0.1 wearsilent.com #payload_delivery, jar.runelure, RuneLure https://threatfox.abuse.ch/ioc/2099696/
 127.0.0.1 minevortex.com #botnet_cc, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2099730/
 127.0.0.1 fcccyk-yoourr-pitaaarass.info #botnet_cc, win.warden_stealer, WARDENStealer https://threatfox.abuse.ch/ioc/2099939/
 127.0.0.1 mparivahan.nextgenn.site #payload_delivery https://threatfox.abuse.ch/ioc/2099946/
@@ -28276,4 +28279,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 28277
+# Number of entries: 28280
