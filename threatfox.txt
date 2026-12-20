@@ -1,4 +1,8 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 a46db02ec6.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2111061/
+127.0.0.1 f20a02ce01.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2111060/
+127.0.0.1 a4ac419f3c.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2111059/
+127.0.0.1 dec04dc34a.scan.leakix.org #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2111058/
 127.0.0.1 8ipxdkuh.lordnking.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2111039/
 127.0.0.1 www.buybuycar.de #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2111034/
 127.0.0.1 bursadireksiyonsende.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2111029/
@@ -7934,6 +7938,7 @@
 127.0.0.1 travertinetholos.info #payload_delivery, js.smartapesg, HANEYMANEY, ZPHP https://threatfox.abuse.ch/ioc/2023403/
 127.0.0.1 7ol955wt.dixierider.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2023398/
 127.0.0.1 dixierider.com #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2023397/
+127.0.0.1 bytesmx.com #payload_delivery, unknown_loader, Unknown Loader https://threatfox.abuse.ch/ioc/2023390/
 127.0.0.1 vmi3740367.contaboserver.net #payload_delivery, win.grandoreiro, Grandoreiro https://threatfox.abuse.ch/ioc/2023382/
 127.0.0.1 vmi3740354.contaboserver.net #payload_delivery, win.grandoreiro, Grandoreiro https://threatfox.abuse.ch/ioc/2023383/
 127.0.0.1 dugwd.cc #botnet_cc, win.spark_rat, SparkRAT https://threatfox.abuse.ch/ioc/2023379/
@@ -13241,6 +13246,7 @@
 127.0.0.1 haltonmalayalees.org #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930242/
 127.0.0.1 espacoanimi.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930129/
 127.0.0.1 costfit.org #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1930031/
+127.0.0.1 byyakoba.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1929963/
 127.0.0.1 alssada.org #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1929870/
 127.0.0.1 aglabservice.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1929856/
 127.0.0.1 aegaeonscs808.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1929852/
@@ -28517,4 +28523,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 28518
+# Number of entries: 28524
