@@ -1,4 +1,5 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 up.bor500.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2117912/
 127.0.0.1 zhhf4t7l.aafiomibur.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2117865/
 127.0.0.1 qi.bongsay33.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2117862/
 127.0.0.1 xx.bor500.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2117863/
@@ -11,7 +12,6 @@
 127.0.0.1 aafipakpakbharat.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2117793/
 127.0.0.1 aafinunukan.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2117792/
 127.0.0.1 ra.bor500.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2117780/
-127.0.0.1 apk.maarifnucore.biz.id #payload_delivery https://threatfox.abuse.ch/ioc/2117776/
 127.0.0.1 4sgu2q06.aafipamebut.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2117702/
 127.0.0.1 104-105-201-89.sslip.io #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2117671/
 127.0.0.1 104.105.201.89.nip.io #botnet_cc, elf.mirai, Katana, Mirai https://threatfox.abuse.ch/ioc/2117672/
@@ -213,8 +213,6 @@
 127.0.0.1 h.pvv77.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115918/
 127.0.0.1 z8.bongsai7.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115919/
 127.0.0.1 af.bonsay33.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115901/
-127.0.0.1 apk.agidin.com #payload_delivery https://threatfox.abuse.ch/ioc/2115892/
-127.0.0.1 apk.nexgomarket.com.br #payload_delivery https://threatfox.abuse.ch/ioc/2115889/
 127.0.0.1 m9.bonsay33.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115872/
 127.0.0.1 f7.bonsay33.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115792/
 127.0.0.1 bonsay33.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2115793/
@@ -1468,7 +1466,6 @@
 127.0.0.1 suntrel.cc #payload_delivery, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2105860/
 127.0.0.1 soft.mtasells.com #payload_delivery, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2105861/
 127.0.0.1 tom.mywisetutor.com #payload_delivery, win.hijackloader, DOILoader, GHOSTPULSE https://threatfox.abuse.ch/ioc/2105862/
-127.0.0.1 scamshield247.com #payload_delivery https://threatfox.abuse.ch/ioc/2107432/
 127.0.0.1 resolve.health-run.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2107470/
 127.0.0.1 meta1.brewapp.wiki #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2107471/
 127.0.0.1 status.hubnest.work #botnet_cc, win.revstealer, RevStealer https://threatfox.abuse.ch/ioc/2107472/
@@ -29060,4 +29057,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29061
+# Number of entries: 29058
