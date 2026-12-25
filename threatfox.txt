@@ -1,4 +1,10 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 er.eemellygsbf.cyou #botnet_cc https://threatfox.abuse.ch/ioc/2119493/
+127.0.0.1 host-91-243-22-180.la.net.ua #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2119458/
+127.0.0.1 hk.bosmpire.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2119445/
+127.0.0.1 1sw68izj.aafipematangsiantar.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119439/
+127.0.0.1 ebwwqn63.aafipati.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119437/
+127.0.0.1 7lhc89jz.aafipidie.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119434/
 127.0.0.1 fvlhuj3q.aafipasaman.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119429/
 127.0.0.1 07slzie0.aafipapani.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119428/
 127.0.0.1 aafipematangsiantar.org #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2119427/
@@ -29009,4 +29015,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29010
+# Number of entries: 29016
