@@ -1,4 +1,6 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 payrtochallan.online #payload_delivery https://threatfox.abuse.ch/ioc/2125220/
+127.0.0.1 18tiktokk.shop #botnet_cc https://threatfox.abuse.ch/ioc/2125215/
 127.0.0.1 wuhtt5mh.bitxchange.live #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2125137/
 127.0.0.1 bitxchange.live #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2125135/
 127.0.0.1 ebccnet.com #payload_delivery, win.strelastealer, StrelaStealer https://threatfox.abuse.ch/ioc/2125132/
@@ -29146,4 +29148,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29147
+# Number of entries: 29149
