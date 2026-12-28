@@ -1,4 +1,6 @@
 # Generated from https://threatfox.abuse.ch/export/csv/domains/full/
+127.0.0.1 184.97.70.34.bc.googleusercontent.com #payload_delivery, php.shin_webshell, php.shin_webshell https://threatfox.abuse.ch/ioc/2127862/
+127.0.0.1 mzl88.yyydv.top #botnet_cc https://threatfox.abuse.ch/ioc/2127856/
 127.0.0.1 8canq8c1.com-promo.live #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2127853/
 127.0.0.1 com-promo.live #payload_delivery, js.clearfake, ClearFake https://threatfox.abuse.ch/ioc/2127851/
 127.0.0.1 l.rkk55.org #botnet_cc, win.vidar, Vidar https://threatfox.abuse.ch/ioc/2127850/
@@ -27873,6 +27875,7 @@
 127.0.0.1 lastore7kajp3.duckdns.org #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1804678/
 127.0.0.1 gapo.rako9jabus1.com #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/1804674/
 127.0.0.1 firewai.biz #botnet_cc, win.remus, Remus https://threatfox.abuse.ch/ioc/1804643/
+127.0.0.1 naqlacompany.com #payload_delivery, js.iclickfix, IClickFix https://threatfox.abuse.ch/ioc/1804432/
 127.0.0.1 secure-server.sbs #botnet_cc, win.cobalt_strike, Agentemis, BEACON https://threatfox.abuse.ch/ioc/1803685/
 127.0.0.1 u888lm.com #botnet_cc, win.nanocore, Nancrat, NanoCore https://threatfox.abuse.ch/ioc/1803646/
 127.0.0.1 mambet.lol #payload_delivery https://threatfox.abuse.ch/ioc/1803404/
@@ -29407,4 +29410,4 @@
 127.0.0.1 jamaru1444.myftp.biz #botnet_cc, win.remcos, RemcosRAT, Remvio https://threatfox.abuse.ch/ioc/228063/
 127.0.0.1 google-js.org.za #cc_skimming, js.magecart, magecart https://threatfox.abuse.ch/ioc/1489/
 127.0.0.1 servx278x.xyz #botnet_cc, win.systembc, Coroxy, DroxiDat https://threatfox.abuse.ch/ioc/1003/
-# Number of entries: 29408
+# Number of entries: 29411
